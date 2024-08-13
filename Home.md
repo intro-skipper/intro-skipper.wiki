@@ -29,9 +29,9 @@ These parameters can be configured by opening the plugin settings
 
 ## Detection types
 
-#### Chapter
+### Chapter
 
-####. Chromaprint
+### Chromaprint
 
-#### Black frame
+### Black frame
 The blackframe filter in FFmpeg is a video filter that detects black (or nearly black) frames within a video stream. This filter itself doesn't directly relate to decoding, whether hardware or software. but rather to the analysis of video frames for a specific characteristic (in this case, black frames). All the processing is always done by the CPU.
