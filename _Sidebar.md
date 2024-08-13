@@ -1,4 +1,4 @@
-# My menu
+# Intro Skipper
 * [Installation][installation]
 * [Troubleshooting][troubleshooting]
 * [API][api]
