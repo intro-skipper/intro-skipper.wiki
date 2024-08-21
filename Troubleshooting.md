@@ -36,7 +36,7 @@
         ```
       Note that you might need to repeat this command after Jellyfin updates.
 
-    - **Windows:** Locate `index.html` in `C:\Program Files\Jellyfin\Server\jellyfin-web` and modify the permissions for your user to Full Control. After making this change, restart Jellyfin.
+    - **Windows:** Locate `index.html` in `C:\Program Files\Jellyfin\Server\jellyfin-web` and add or modify your user in the folder permissions to have Full Control. After making this change, restart Jellyfin.
 
     - **NixOS:** Please refer to the [official NixOS wiki](https://wiki.nixos.org/wiki/Jellyfin#Intro_Skipper_plugin)
 
