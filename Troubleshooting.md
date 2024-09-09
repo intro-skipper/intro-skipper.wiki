@@ -34,7 +34,7 @@
         ```sh
         sudo dpkg-statoverride --update --add jellyfin root 0644 /usr/share/jellyfin/web/index.html
         ```
-      Note that you might need to repeat this command after Jellyfin updates.
+      Note: This is a persistent change that will also be applied to Jellyfin updates.
 
     - **Windows:** Locate `index.html` in `C:\Program Files\Jellyfin\Server\jellyfin-web` and add or modify your user in the folder permissions to have Full Control. After making this change, restart Jellyfin.
 
