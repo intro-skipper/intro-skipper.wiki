@@ -32,7 +32,7 @@
       Run the following command to fix the permissions on `index.html`:
       
         ```sh
-        sudo chown jellyfin /usr/share/jellyfin/web/index.html
+        sudo dpkg-statoverride --update --add jellyfin root 0644 /usr/share/jellyfin/web/index.html
         ```
       Note that you might need to repeat this command after Jellyfin updates.
 
