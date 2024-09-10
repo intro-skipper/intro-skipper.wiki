@@ -9,3 +9,5 @@
 5. Go to Dashboard -> Scheduled Tasks -> Analyze Episodes and click the play button
 6. After a season has completed analyzing, play some episodes from it and observe the results
     1. Status updates are logged before analyzing each season of a show
+### Note: Legacy support (10.8)
+Repository: `https://raw.githubusercontent.com/jumoog/intro-skipper/10.8/manifest.json`
