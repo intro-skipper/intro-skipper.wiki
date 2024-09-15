@@ -1,4 +1,4 @@
-## Playback
+*These settings customize the look and feel of the UI when skipping intros / credits*
 #### Automatic intro
 #### Intro playback duration
 *This is the amount of the intro to play before a skip is initiated or prompted*
