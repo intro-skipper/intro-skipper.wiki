@@ -33,6 +33,14 @@
 ### Silence Detection
 
 ### Process Configuration
+#### Chromaprint Analysis
+*Disabling this option skips chromaprint analysis and will not generate any fingerprint files*  
+*This option should only be used for debugging or on systems where chromaprint is not possible*
+#### Cache Fingerprints
+*Disabling this option will not read from or write to the cache until this option is enabled*  
+*This option should only be used for debugging or on systems where caching is not possible*
+#### ffmpeg Priority
+#### ffmpeg Threads
 
 ## Playback
 #### Automatic intro
@@ -49,7 +57,7 @@
 #### Skip prompt offset
 *The amount of time the skip button will be visible **before** the intro begins*
 #### Skip prompt timeout
-*The amount of time **after** an intro begins that the button will be visible*
+*The amount of time **after** an intro begins that the skip button will be visible*
 #### Intro playback duration
 *This is the amount of the intro ending to play when a skip has been executed*
 ### UI Customization
