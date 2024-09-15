@@ -39,6 +39,11 @@
 #### Skip prompt timeout
 #### Intro playback duration
 *This is the amount of the intro ending to play when a skip has been executed*
+### UI Customization
+#### Skip intro button text
+#### Skip credit button text
+#### Auto skip intro notification
+#### Auto skip credit notification
 
 ## Advanced
 *These settings allow editing timestamps, excluding seasons, and clearing cache*
