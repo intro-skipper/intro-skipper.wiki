@@ -1,4 +1,3 @@
-## Analysis
 *These are the basic options for how intros / credits skipping should be handled*
 
 #### Automatic Intro Scan
