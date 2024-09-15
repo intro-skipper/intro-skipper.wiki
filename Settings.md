@@ -9,9 +9,6 @@
 #### Library Filtering
 *Allows selecting the specific libraries that will be analyzed by the plugin*
 
-
-*These settings allow you to customize how intros / credits are identified*
-
 #### Audio Percentage
 #### Max Analysis Length
 #### Min Intro Length
@@ -27,6 +24,21 @@
 ### Process Configuration
 
 ## Playback
+#### Automatic intro
+#### Intro playback duration
+*This is the amount of the intro to play before a skip is initiated or prompted*
+#### Automatic credit
+#### Credit playback duration
+*This is the amount of credits to play before a skip is initiated or prompted*
+#### Auto skip clients
+*These clients will always skip automatically, even when enabling a skip button*
+#### Show skip button
+#### Display button for intro duration
+*Displays the skip button for the entire intro, even if a timeout was already set*
+#### Skip prompt delay
+#### Skip prompt timeout
+#### Intro playback duration
+*This is the amount of the intro ending to play when a skip has been executed*
 
 ## Advanced
 *These settings allow editing timestamps, excluding seasons, and clearing cache*
