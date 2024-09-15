@@ -5,6 +5,9 @@
     * ### [Configure the plugin][configure]
     * ### [Custom FFMPEG (MacOS)][custom-ffmpeg]
 * ## [Plugin Settings][settings]
+    * ### [Skip Options][settings-skip]
+    * ### [Parameters][settings-params]
+    * ### [Advanced][settings-advanced]
 * ## [Troubleshooting][troubleshooting]
     * ### [Task fails instantly][task-fail]
     * ### [Button not visible][no-button]
@@ -18,6 +21,9 @@
 [configure]: https://github.com/jumoog/intro-skipper/wiki/Installation#step-2-configure-the-plugin
 [custom-ffmpeg]: https://github.com/jumoog/intro-skipper/wiki/Custom-FFMPEG-(MacOS)
 [settings]: https://github.com/jumoog/intro-skipper/wiki/Settings
+[settings-skip]: https://github.com/jumoog/intro-skipper/wiki/Settings#skip-options
+[settings-params]: https://github.com/jumoog/intro-skipper/wiki/Settings#parameters
+[settings-advanced]: https://github.com/jumoog/intro-skipper/wiki/Settings#advanced
 [troubleshooting]: https://github.com/jumoog/intro-skipper/wiki/Troubleshooting
 [task-fail]: https://github.com/jumoog/intro-skipper/wiki/Troubleshooting#scheduled-tasks-fail-instantly
 [no-button]: https://github.com/jumoog/intro-skipper/wiki/Troubleshooting#skip-button-is-not-visible
