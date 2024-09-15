@@ -4,7 +4,7 @@
     * ### [Install the plugin][install]
     * ### [Configure the plugin][configure]
     * ### [Custom FFMPEG (MacOS)][custom-ffmpeg]
-* ## [Plugin Option][settings]
+* ## [Plugin Settings][settings]
 * ## [Troubleshooting][troubleshooting]
     * ### [Task fails instantly][task-fail]
     * ### [Button not visible][no-button]
