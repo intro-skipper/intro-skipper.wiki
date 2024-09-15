@@ -5,8 +5,8 @@
     * ### [Configure the plugin][configure]
     * ### [Custom FFMPEG (MacOS)][custom-ffmpeg]
 * ## [Plugin Settings][settings]
-    * ### [Skip Options][settings-skip]
-    * ### [Parameters][settings-params]
+    * ### [Analysis][settings-analysis]
+    * ### [Playback][settings-playback]
     * ### [Advanced][settings-advanced]
 * ## [Troubleshooting][troubleshooting]
     * ### [Task fails instantly][task-fail]
@@ -21,8 +21,8 @@
 [configure]: https://github.com/jumoog/intro-skipper/wiki/Installation#step-2-configure-the-plugin
 [custom-ffmpeg]: https://github.com/jumoog/intro-skipper/wiki/Custom-FFMPEG-(MacOS)
 [settings]: https://github.com/jumoog/intro-skipper/wiki/Settings
-[settings-skip]: https://github.com/jumoog/intro-skipper/wiki/Settings#skip-options
-[settings-params]: https://github.com/jumoog/intro-skipper/wiki/Settings#parameters
+[settings-analysis]: https://github.com/jumoog/intro-skipper/wiki/Settings#analysis
+[settings-playback]: https://github.com/jumoog/intro-skipper/wiki/Settings#playback
 [settings-advanced]: https://github.com/jumoog/intro-skipper/wiki/Settings#advanced
 [troubleshooting]: https://github.com/jumoog/intro-skipper/wiki/Troubleshooting
 [task-fail]: https://github.com/jumoog/intro-skipper/wiki/Troubleshooting#scheduled-tasks-fail-instantly
