@@ -13,15 +13,19 @@
 *Allows selecting the specific libraries that will be analyzed by the plugin*
 
 #### Audio Percentage
-*The relative amount of audio in a show that should be analyzed* 
+*The relative amount of audio in a show that should be analyzed*  
 *In a 10 minute show, 10% would analyze the first minute*
 #### Max Analysis Length
-*The maximum amount of time from the start of a show to analyze*
+*The maximum amount of time from the start of a show to analyze*  
 *Setting a value of 5 will analyze the first 5 minutes of the show*
 #### Min Intro Length
+*The minimum length of video necessary to be considered an intro*
 #### Max Intro Length
+*The maximum length before a video is no longer considered an intro* 
 #### Min Credit Length
+*The minimum length of video necessary to be considered credits*
 #### Max Credit Length
+*The maximum length before a video is no longer considered credits* 
 
 ### EDL Files
 *Files used by some media players to determine skipped sections during playback*
@@ -42,8 +46,10 @@
 #### Show skip button
 #### Display button for intro duration
 *Displays the skip button for the entire intro, even if a timeout was already set*
-#### Skip prompt delay
+#### Skip prompt offset
+*The amount of time the skip button will be visible **before** the intro begins*
 #### Skip prompt timeout
+*The amount of time **after** an intro begins that the button will be visible*
 #### Intro playback duration
 *This is the amount of the intro ending to play when a skip has been executed*
 ### UI Customization
