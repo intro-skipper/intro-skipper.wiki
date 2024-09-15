@@ -1,11 +1,12 @@
-*Coming Soon*
-
 ## Analysis
 *These are the basic options for how intros / credits skipping should be handled*
 
 #### Automatic
+*Automatically scans newly added media to detect intros / credits individually*
 #### Season 0
+*Allows specials to be included / excluded in the analysis of show intros*
 #### Parallelism
+*Calculates the number of parallel (same time) analysis procedures to execute*
 #### Library Filtering
 *Allows selecting the specific libraries that will be analyzed by the plugin*
 
