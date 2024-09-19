@@ -12,7 +12,7 @@
 
     - **Official Jellyfin Docker:** The container is being run as a non-root user while having been built as a root user, causing the web files to be owned by root. To solve this, you can remove any lines like `User: 1000:1000`, etc. from the Jellyfin Docker Compose file.
 
-    - **LinuxServer Docker Container:** Set an environment variable `DOCKER_MODS=ghcr.io/intro-skipper/intro-skipper` to ensure the permissions are set correctly for the skip button:
+    - **LinuxServer Docker Container:** Set an environment variable `DOCKER_MODS=ghcr.io/intro-skipper/intro-skipper-docker-mod` to ensure the permissions are set correctly for the skip button:
     
         ```yaml
         services:
@@ -23,7 +23,7 @@
               - PUID=1000
               - PGID=1000
               - TZ=Etc/UTC
-              - DOCKER_MODS=ghcr.io/intro-skipper/intro-skipper
+              - DOCKER_MODS=ghcr.io/intro-skipper/intro-skipper-docker-mod
         ```
 
     - **Hotio Docker Container:** For the Hotio Docker Container, you can find the detailed solution to permission issues in the linked GitHub discussion: [Hotio Docker Container Issue Solution](https://github.com/intro-skipper/intro-skipper/issues/198#issuecomment-2169737803).
