@@ -15,18 +15,18 @@
     * ### [Version 1][api-v1]
     * ### [Curl Example][api-curl]
 
-[home]: https://github.com/jumoog/intro-skipper/wiki/Home
-[installation]: https://github.com/jumoog/intro-skipper/wiki/Installation
-[install]: https://github.com/jumoog/intro-skipper/wiki/Installation#step-1-install-the-plugin
-[configure]: https://github.com/jumoog/intro-skipper/wiki/Installation#step-2-configure-the-plugin
-[custom-ffmpeg]: https://github.com/jumoog/intro-skipper/wiki/Custom-FFMPEG-(MacOS)
-[settings]: https://github.com/jumoog/intro-skipper/wiki/Settings
-[settings-analysis]: https://github.com/jumoog/intro-skipper/wiki/Settings-%E2%80%90-Analysis
-[settings-playback]: https://github.com/jumoog/intro-skipper/wiki/Settings-%E2%80%90-Playback
-[settings-advanced]: https://github.com/jumoog/intro-skipper/wiki/Settings-%E2%80%90-Advanced
-[troubleshooting]: https://github.com/jumoog/intro-skipper/wiki/Troubleshooting
-[task-fail]: https://github.com/jumoog/intro-skipper/wiki/Troubleshooting#scheduled-tasks-fail-instantly
-[no-button]: https://github.com/jumoog/intro-skipper/wiki/Troubleshooting#skip-button-is-not-visible
-[api]: https://github.com/jumoog/intro-skipper/blob/master/docs/api.md
-[api-v1]: https://github.com/jumoog/intro-skipper/blob/master/docs/api.md#api-version-1-default
-[api-curl]: https://github.com/jumoog/intro-skipper/blob/master/docs/api.md#example-curl-command
+[home]: https://github.com/intro-skipper/intro-skipper/wiki/Home
+[installation]: https://github.com/intro-skipper/intro-skipper/wiki/Installation
+[install]: https://github.com/intro-skipper/intro-skipper/wiki/Installation#step-1-install-the-plugin
+[configure]: https://github.com/intro-skipper/intro-skipper/wiki/Installation#step-2-configure-the-plugin
+[custom-ffmpeg]: https://github.com/intro-skipper/intro-skipper/wiki/Custom-FFMPEG-(MacOS)
+[settings]: https://github.com/intro-skipper/intro-skipper/wiki/Settings
+[settings-analysis]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Analysis
+[settings-playback]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Playback
+[settings-advanced]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Advanced
+[troubleshooting]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting
+[task-fail]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#scheduled-tasks-fail-instantly
+[no-button]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#skip-button-is-not-visible
+[api]: https://github.com/intro-skipper/intro-skipper/blob/master/docs/api.md
+[api-v1]: https://github.com/intro-skipper/intro-skipper/blob/master/docs/api.md#api-version-1-default
+[api-curl]: https://github.com/intro-skipper/intro-skipper/blob/master/docs/api.md#example-curl-command

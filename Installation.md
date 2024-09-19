@@ -1,6 +1,6 @@
 ### Step 1: Install the plugin
 1. Add this plugin repository to your server:  
-`https://raw.githubusercontent.com/jumoog/intro-skipper/master/manifest.json`
+`https://raw.githubusercontent.com/intro-skipper/intro-skipper/master/manifest.json`
 2. Install the Intro Skipper plugin from the General section
 3. Restart Jellyfin
 ### Step 2: Configure the plugin
@@ -11,4 +11,4 @@
 6. After a season has completed analyzing, play some episodes from it and observe the results
     1. Status updates are logged before analyzing each season of a show
 ### Note: Legacy support (10.8)
-    https://raw.githubusercontent.com/jumoog/intro-skipper/10.8/manifest.json
+    https://raw.githubusercontent.com/intro-skipper/intro-skipper/10.8/manifest.json
