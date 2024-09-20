@@ -3,7 +3,7 @@
 `https://raw.githubusercontent.com/intro-skipper/intro-skipper/master/manifest.json`
 2. Install the Intro Skipper plugin from the General section
 3. Restart Jellyfin
-### Step 2: Configure the plugin
+### Step 2: Verify the plugin
 4. OPTIONAL: Enable automatic skipping or skip button
     1. Go to Dashboard -> Plugins -> Intro Skipper
     2. Check "Automatically skip intros" or "Show skip intro button" and click Save
