@@ -2,7 +2,7 @@
 
 * ## [Installation][installation]
     * ### [Install the plugin][install]
-    * ### [Configure the plugin][configure]
+    * ### [Verify the plugin][verify]
     * ### [Custom FFMPEG (MacOS)][custom-ffmpeg]
 * ## [Plugin Settings][settings]
     * ### [Analysis][settings-analysis]
@@ -18,7 +18,7 @@
 [home]: https://github.com/intro-skipper/intro-skipper/wiki/Home
 [installation]: https://github.com/intro-skipper/intro-skipper/wiki/Installation
 [install]: https://github.com/intro-skipper/intro-skipper/wiki/Installation#step-1-install-the-plugin
-[configure]: https://github.com/intro-skipper/intro-skipper/wiki/Installation#step-2-configure-the-plugin
+[verify]: https://github.com/intro-skipper/intro-skipper/wiki/Installation#step-2-verify-the-plugin
 [custom-ffmpeg]: https://github.com/intro-skipper/intro-skipper/wiki/Custom-FFMPEG-(MacOS)
 [settings]: https://github.com/intro-skipper/intro-skipper/wiki/Settings
 [settings-analysis]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Analysis
