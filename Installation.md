@@ -7,7 +7,7 @@
 4. OPTIONAL: Enable automatic skipping or skip button
     1. Go to Dashboard -> Plugins -> Intro Skipper
     2. Check "Automatically skip intros" or "Show skip intro button" and click Save
-5. Go to Dashboard -> Scheduled Tasks -> Analyze Episodes and click the play button
+5. Go to Dashboard -> Scheduled Tasks -> Click the play button on the desired Analyze task
 6. After a season has completed analyzing, play some episodes from it and observe the results
     1. Status updates are logged before analyzing each season of a show
 ### Note: Legacy support (10.8)
