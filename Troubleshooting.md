@@ -7,7 +7,7 @@
 
 #### Skip button is not visible
 - Verify you have successfully completed the scheduled task at least once
-- Clear your browser cache and reload the Jellyfin server webpage
+- Clear your browser or client cache and reload the Jellyfin server webpage
 - Fix any permission mismatches between the web folder and Jellyfin server
 
     - **Official Jellyfin Docker:** The container is being run as a non-root user while having been built as a root user, causing the web files to be owned by root. To solve this, you can remove any lines like `User: 1000:1000`, etc. from the Jellyfin Docker Compose file.
@@ -42,6 +42,6 @@
 
     * <b>Install from distro repositories -</b> the jellyfin-server will execute as `jellyfin` user while the web files will be owned by `root`, `www-data`, etc. This can <i>likely</i> be fixed by adding the `jellyfin` user (or whichever user executes the jellyfin server) to the same group that owns the jellyfin-web folders. **You should only do this if they are owned by a group other than root**.
 
-- The official Android app requires that you use the default web player to display a button and may require clearing the app cache after installing the plugin or enabling the button.
+- The official Android app requires using the default web player to display a button and may require clearing the app cache after installing the plugin or enabling the button. Auto skip is supported by the web and internal players. External player support may vary and cannot be addressed through the plugin.
 
-- The official Android **TV** app does not support the skip button. For this app, you will need to use the autoskip option. Please note that there is currently an [issue](https://github.com/intro-skipper/intro-skipper/issues/168) with autoskip not working because the apps never receive the seek command from Jellyfin.
+- The official Android **TV** app does not support the skip button. For this app, you will need to use the autoskip option. Please note that there is currently an [issue](https://github.com/intro-skipper/intro-skipper/issues/168) with autoskip not working because the app never receives a seek command from Jellyfin.
