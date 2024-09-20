@@ -44,4 +44,4 @@
 
 - The official Android app requires using the default web player to display a button and may require clearing the app cache after installing the plugin or enabling the button. Auto skip is supported by the web and internal players. External player support may vary and cannot be addressed through the plugin.
 
-- The official Android **TV** app does not support the skip button. For this app, you will need to use the autoskip option. Please note that there is currently an [issue](https://github.com/intro-skipper/intro-skipper/issues/168) with autoskip not working because the client never receives a seek command from Jellyfin.
+- The official Android **TV** app does not support the skip button. For this app, you will need to use the autoskip option. Note: there is currently an [issue](https://github.com/intro-skipper/intro-skipper/issues/168) with autoskip not working because the client never receives a seek command from Jellyfin.
