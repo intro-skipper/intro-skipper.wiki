@@ -1,9 +1,19 @@
+#### Status NotSupported
+You have installed a plugin version that doesn't work with your Jellyfin version. For example, you can't use Jellyfin version `10.9` with Intro Skipper version `0.1.18.0`.
+
 #### Scheduled tasks fail instantly
 - Verify that Intro Skipper can detect ffmpeg with Chromaprint
     - Dashboard -> Plugins -> Intro Skipper -> Support Bundle Info
 - Verify that ffmpeg is installed and detected by jellyfin
     - Dashboard -> Playback -> FFmpeg path
 - Verify that Chromaprint is enabled in ffmpeg (`--enable-chromaprint`)
+
+#### Autoskip is not working
+If you can't see this buttons for your client in the dashboard:
+ 
+![grafik](https://github.com/jumoog/intro-skipper/assets/5268791/e3a5b24c-5107-496a-ac29-2e84a42d3cb7)
+ 
+autoskip won't work either. See [Issue](https://github.com/intro-skipper/intro-skipper/issues/168)
 
 #### Skip button is not visible
 - Verify you have successfully completed the scheduled task at least once
@@ -82,13 +92,3 @@ The Android client requires using the default web player to display a button and
 The Android TV client does not support the skip button. For this app, you will need to use the autoskip option. Note: there is currently an [issue](https://github.com/intro-skipper/intro-skipper/issues/168) with autoskip not working because the client never receives a seek command from Jellyfin.
 </details>
 </ul>
-
-#### Autoskip is not working
-If you can't see this buttons for your client in the dashboard:
- 
-![grafik](https://github.com/jumoog/intro-skipper/assets/5268791/e3a5b24c-5107-496a-ac29-2e84a42d3cb7)
- 
-autoskip won't work either. See [Issue](https://github.com/intro-skipper/intro-skipper/issues/168)
-
-#### Status NotSupported
-You have installed a plugin version that doesn't work with your Jellyfin version. For example, you can't use Jellyfin version `10.9` with Intro Skipper version `0.1.18.0`.
