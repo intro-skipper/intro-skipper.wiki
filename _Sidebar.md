@@ -9,7 +9,6 @@
     * ### [Playback][settings-playback]
     * ### [Advanced][settings-advanced]
 * ## [Troubleshooting][troubleshooting]
-    * ### [Status NotSupported][not-supported]
     * ### [Task fails instantly][task-fail]
     * ### [Button not visible][no-button]
     * ### [Auto skip no skips][no-auto-skip]
@@ -27,7 +26,6 @@
 [settings-playback]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Playback
 [settings-advanced]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Advanced
 [troubleshooting]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting
-[not-supported]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#status-notsupported
 [task-fail]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#scheduled-tasks-fail-instantly
 [no-button]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#skip-button-is-not-visible
 [no-auto-skip]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#autoskip-is-not-working
