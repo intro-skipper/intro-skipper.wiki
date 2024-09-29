@@ -8,6 +8,7 @@
     * ### [Analysis][settings-analysis]
     * ### [Playback][settings-playback]
     * ### [Advanced][settings-advanced]
+* ## [Tips and Tricks][tips-tricks]
 * ## [Troubleshooting][troubleshooting]
     * ### [Task fails instantly][task-fail]
     * ### [Button not visible][no-button]
@@ -25,6 +26,7 @@
 [settings-analysis]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Analysis
 [settings-playback]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Playback
 [settings-advanced]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Advanced
+[tips-tricks]: https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks
 [troubleshooting]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting
 [task-fail]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#scheduled-tasks-fail-instantly
 [no-button]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#skip-button-is-not-visible
