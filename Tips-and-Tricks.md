@@ -9,7 +9,7 @@ These are optional suggestions to improve your experience with Intro Skipper
 - Return to the plugin settings and enable “Chromaprint analysis”
     - Don’t forget to save your settings before leaving
 
-*You can start the “Detect Intros and Credits” scheduled task now or wait for it to automatically run at the scheduled time while still being able to skip intros for any shows that contain chapters immediately.*
+*You can start the “Detect Intros and Credits” scheduled task now or let it to automatically run at the scheduled time while still being able to skip intros for any shows that contain chapters immediately.*
 
 ### Clean up credits UI
 *This removes an unnecessary popup to skip based on remaining time*
