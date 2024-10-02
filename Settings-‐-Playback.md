@@ -1,13 +1,16 @@
 *These settings customize the look and feel of the UI when skipping intros / credits*
+
+*Note: Setting a skip method in the player options dialog of a client will **permanently** override the server setting for that client until the client's local storage is reset*
+
 #### Automatic intro
 #### Intro playback duration
 *This is the amount of the intro to play before a skip is initiated or prompted*
 #### Automatic credit
 #### Credit playback duration
 *This is the amount of credits to play before a skip is initiated or prompted*
-#### Auto skip clients
-*These clients will always skip automatically, even when enabling a skip button*
 #### Show skip button
+#### Auto skip clients
+*These clients will still skip automatically when enabling a skip button*
 #### Display button for intro duration
 *Displays the skip button for the entire intro, even if a timeout was already set*
 #### Skip prompt offset
