@@ -82,7 +82,7 @@ The Android client requires using the default web player to display a button and
 <details>
 <summary><strong>Official Android TV app</strong></summary>
 
-The Android TV client does not support the skip button. For this app, you will need to use the autoskip option. Note: there is currently an [issue](https://github.com/intro-skipper/intro-skipper/issues/168) with autoskip not working because the client never receives a seek command from Jellyfin.
+The Android TV client does not support the skip button prior to Jellyfin 10.10. For Jellyfin servers prior to 10.9, you may either install [our modified version](https://github.com/intro-skipper/jellyfin-androidtv/releases) or enable automatic skipping.
 </details>
 </ul>
 
