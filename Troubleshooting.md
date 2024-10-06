@@ -17,12 +17,14 @@ You have installed a plugin version that doesn't work with your Jellyfin version
 <details>
 <summary><strong>Official Jellyfin Docker</strong></summary>
 <br />
+
 The container is being run as a non-root user while having been built as a root user, causing the web files to be owned by root. To solve this, you can remove any lines like `User: 1000:1000`, etc. from the Jellyfin Docker Compose file.
 </details>
 
 <details>
 <summary><strong>LinuxServer Docker Container</strong></summary>
 <br />
+
 Set an environment variable `DOCKER_MODS=ghcr.io/intro-skipper/intro-skipper-docker-mod` to ensure the permissions are set correctly for the skip button:
     
 ```yaml
@@ -41,12 +43,14 @@ Set an environment variable `DOCKER_MODS=ghcr.io/intro-skipper/intro-skipper-doc
 <details>
 <summary><strong>Hotio Docker Container</strong></summary>
 <br />
+
 For the Hotio Docker Container, you can find the detailed solution to permission issues in the linked GitHub discussion: [Hotio Docker Container Issue Solution](https://github.com/intro-skipper/intro-skipper/issues/198#issuecomment-2169737803).
 </details>
 
 <details>
 <summary><strong>Ubuntu/Debian</strong></summary>
 <br />
+
 Run the following command to fix the permissions on `index.html`:
  
 ```sh
@@ -58,31 +62,36 @@ Note: This is a persistent change that will also be applied to Jellyfin updates.
 <details>
 <summary><strong>Windows</strong></summary>
 <br />
+
 Locate `index.html` in `C:\Program Files\Jellyfin\Server\jellyfin-web` and add or modify your user in the folder permissions to have Full Control. After making this change, restart Jellyfin.
 </details>
 
 <details>
 <summary><strong>NixOS</strong></summary>
 <br />
+
 Please refer to the [official NixOS wiki](https://wiki.nixos.org/wiki/Jellyfin#Intro_Skipper_plugin)
 </details>
 
 <details>
 <summary><strong>Install from distro repositories</strong></summary>
 <br />
+
 The jellyfin-server will execute as `jellyfin` user while the web files will be owned by `root`, `www-data`, etc. This can <i>likely</i> be fixed by adding the `jellyfin` user (or whichever user executes the jellyfin server) to the same group that owns the jellyfin-web folders. **You should only do this if they are owned by a group other than root**.
 </details>
 
 <details>
 <summary><strong>Official Android app</strong></summary>
 <br />
+
 The Android client requires using the default web player to display a button and may require clearing the app cache after installing the plugin or enabling the button. Alternatively, you may enable automatic skipping for the client or the entire server. External player support may vary and cannot be addressed through the plugin.
 </details>
 
 <details>
 <summary><strong>Official Android TV app</strong></summary>
 <br />
-The Android TV client does not support the skip button prior to Jellyfin 10.10. For Jellyfin 10.9 servers, you may either install [our modified version](https://github.com/intro-skipper/jellyfin-androidtv/releases) or enable automatic skipping for the client or the entire server.
+
+The Android TV client does not support the skip button prior to Jellyfin 10.10. For Jellyfin 10.9 servers, you may either install [our modified client](https://github.com/intro-skipper/jellyfin-androidtv/releases) or enable automatic skipping for the client or the entire server.
 </details>
 </ul>
 
