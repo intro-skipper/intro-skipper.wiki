@@ -76,7 +76,7 @@ The jellyfin-server will execute as `jellyfin` user while the web files will be 
 <details>
 <summary><strong>Official Android app</strong></summary>
 
-The Android client requires using the default web player to display a button and may require clearing the app cache after installing the plugin or enabling the button. Auto skip is supported by the web and internal players. External player support may vary and cannot be addressed through the plugin.
+The Android client requires using the default web player to display a button and may require clearing the app cache after installing the plugin or enabling the button. Alternatively, you may enable automatic skipping for the client or the entire server. External player support may vary and cannot be addressed through the plugin.
 </details>
 
 <details>
