@@ -4,18 +4,22 @@
     * ### [Install the plugin][install]
     * ### [Verify the plugin][verify]
     * ### [Custom FFMPEG (MacOS)][custom-ffmpeg]
+
 * ## [Plugin Settings][settings]
     * ### [Analysis][settings-analysis]
     * ### [Playback][settings-playback]
     * ### [Advanced][settings-advanced]
+
 * ## [Tips and Tricks][tips-tricks]
     * ### [Quick start][tips-startup]
     * ### [Clean up credits UI][tips-credit-ui]
-    * ### [Editing a timestamp][tips-editor]
+    * ### [Edit a timestamp][tips-editor]
+
 * ## [Troubleshooting][troubleshooting]
     * ### [Task fails instantly][task-fail]
     * ### [Button not visible][no-button]
     * ### [Auto skip no skips][no-auto-skip]
+
 * ## [API][api]
     * ### [Version 1][api-v1]
     * ### [Curl Example][api-curl]
