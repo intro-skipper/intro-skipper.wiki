@@ -20,7 +20,7 @@ These are **optional** suggestions to improve your experience with Intro Skipper
 *This is a user setting and will need to be enabled by each individually*
 
 
-### Editing individual timestamps
+### Edit individual timestamps
 
 
 ![3 dot menu](https://github.com/user-attachments/assets/948a1ffa-dc39-4ec1-94ff-de9fc01a0007)
