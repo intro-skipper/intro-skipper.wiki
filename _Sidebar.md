@@ -9,6 +9,9 @@
     * ### [Playback][settings-playback]
     * ### [Advanced][settings-advanced]
 * ## [Tips and Tricks][tips-tricks]
+    * ### [Quick start][tips-startup]
+    * ### [Clean up credits UI][tips-credit-ui]
+    * ### [Editing a timestamp][tips-editor]
 * ## [Troubleshooting][troubleshooting]
     * ### [Task fails instantly][task-fail]
     * ### [Button not visible][no-button]
@@ -18,19 +21,27 @@
     * ### [Curl Example][api-curl]
 
 [home]: https://github.com/intro-skipper/intro-skipper/wiki/Home
+
 [installation]: https://github.com/intro-skipper/intro-skipper/wiki/Installation
 [install]: https://github.com/intro-skipper/intro-skipper/wiki/Installation#step-1-install-the-plugin
 [verify]: https://github.com/intro-skipper/intro-skipper/wiki/Installation#step-2-verify-the-plugin
 [custom-ffmpeg]: https://github.com/intro-skipper/intro-skipper/wiki/Custom-FFMPEG-(MacOS)
+
 [settings]: https://github.com/intro-skipper/intro-skipper/wiki/Settings
 [settings-analysis]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Analysis
 [settings-playback]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Playback
 [settings-advanced]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Advanced
+
 [tips-tricks]: https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks
+[tips-startup]: https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks#quick-start
+[tips-credit-ui]: https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks#clean-up-credits-ui
+[tips-editor]: https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks#editing-individual-timestamps
+
 [troubleshooting]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting
 [task-fail]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#scheduled-tasks-fail-instantly
 [no-button]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#skip-button-is-not-visible
 [no-auto-skip]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#autoskip-is-not-working
+
 [api]: https://github.com/intro-skipper/intro-skipper/blob/master/docs/api.md
 [api-v1]: https://github.com/intro-skipper/intro-skipper/blob/master/docs/api.md#api-version-1-default
 [api-curl]: https://github.com/intro-skipper/intro-skipper/blob/master/docs/api.md#example-curl-command
