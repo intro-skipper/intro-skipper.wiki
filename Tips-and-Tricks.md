@@ -21,8 +21,12 @@ These are **optional** suggestions to improve your experience with Intro Skipper
 
 
 ### Edit individual timestamps
-
-
+*This allows manually editing the intro / credits timestamp for a single episode*
+- Open the series and select the season containing the episode
+- Click the 3 dots at the far right of the episode to edit
 ![3 dot menu](https://github.com/user-attachments/assets/948a1ffa-dc39-4ec1-94ff-de9fc01a0007)
+- Select “Edit metadata” from the popup menu that appears
 ![Edit metadata](https://github.com/user-attachments/assets/b6ab02de-37b8-418e-b621-62ef287c9b50)
+- Scroll to the bottom of the page and edit as desired
 ![Intro Skipper](https://github.com/user-attachments/assets/16f30e01-5eb8-40ef-b22a-3cbc53f22571)
+- Don’t forget to save the metadata to apply your changes
