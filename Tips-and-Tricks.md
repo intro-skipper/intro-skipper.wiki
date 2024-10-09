@@ -25,4 +25,4 @@ These are **optional** suggestions to improve your experience with Intro Skipper
 
 ![3 dot menu](https://github.com/user-attachments/assets/948a1ffa-dc39-4ec1-94ff-de9fc01a0007)
 ![Edit metadata](https://github.com/user-attachments/assets/b6ab02de-37b8-418e-b621-62ef287c9b50)
-![Intro Skipper](https://github.com/user-attachments/assets/c45c5845-155a-4437-bd08-ad4e23db447b)
+![Intro Skipper](https://github.com/user-attachments/assets/16f30e01-5eb8-40ef-b22a-3cbc53f22571)
