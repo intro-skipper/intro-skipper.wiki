@@ -1,6 +1,6 @@
 These are **optional** suggestions to improve your experience with Intro Skipper
 
-### Quick start
+### Quick start analysis
 *This is a trick to get intro skipping up and running ASAP*
 - In the plugin settings, open the “Process Configuration” section
 - Uncheck “Chromaprint analysis” and save your settings
