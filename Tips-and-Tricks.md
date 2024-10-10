@@ -1,14 +1,5 @@
 These are **optional** suggestions to improve your experience with Intro Skipper
 
-### Quick start scan
-*This is a trick to get intro skipping up and running ASAP*
-- In the plugin settings, open the “Process Configuration” section
-- Uncheck “Chromaprint analysis” and save your settings
-- Open the “Scheduled Tasks” menu and run “Detect Intros”
-    - Wait for the task to complete before proceeding
-- Return to the plugin settings and enable “Chromaprint analysis”
-    - Don’t forget to save your settings before leaving
-
 *You can start the “Detect Intros and Credits” scheduled task now or allow it to automatically run at the scheduled time while still being able to skip intros for any shows that contain chapters immediately.*
 
 ### Clean up credits UI
@@ -30,3 +21,14 @@ These are **optional** suggestions to improve your experience with Intro Skipper
 - Scroll to the bottom of the page and edit as desired
 ![Intro Skipper](https://github.com/user-attachments/assets/16f30e01-5eb8-40ef-b22a-3cbc53f22571)
 - Don’t forget to save the metadata to apply your changes
+
+### Quick start scan
+*This is a trick to get intro skipping up and running ASAP*
+
+**This trick is no longer available or necessary after 10.8**
+- In the plugin settings, open the “Process Configuration” section
+- Uncheck “Chromaprint analysis” and save your settings
+- Open the “Scheduled Tasks” menu and run “Detect Intros”
+    - Wait for the task to complete before proceeding
+- Return to the plugin settings and enable “Chromaprint analysis”
+    - Don’t forget to save your settings before leaving
