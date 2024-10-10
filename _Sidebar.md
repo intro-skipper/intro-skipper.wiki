@@ -11,7 +11,6 @@
     * ### [Advanced][settings-advanced]
 
 * ## [Tips and Tricks][tips-tricks]
-    * ### [Quick start scan][tips-startup]
     * ### [Clean up credits UI][tips-credit-ui]
     * ### [Edit a timestamp][tips-editor]
 
@@ -37,7 +36,6 @@
 [settings-advanced]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Advanced
 
 [tips-tricks]: https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks
-[tips-startup]: https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks#quick-start-scan
 [tips-credit-ui]: https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks#clean-up-credits-ui
 [tips-editor]: https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks#editing-individual-timestamps
 
