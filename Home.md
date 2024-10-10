@@ -16,6 +16,10 @@
   * Debian Linux based native installs: provided by the `jellyfin-ffmpeg6` package
   * MacOS native installs: build ffmpeg with chromaprint support ([instructions](https://github.com/intro-skipper/intro-skipper/wiki/Custom-FFMPEG-(MacOS)))
 
+## Limitations
+
+* SyncPlay is not (yet) compatible with any method of skipping due to the nature of how the clients are synced. 
+
 ## Detection parameters
 
 Show introductions will be detected if they are:
