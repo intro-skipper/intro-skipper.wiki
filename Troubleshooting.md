@@ -96,8 +96,7 @@ The Android TV client does not support the skip button prior to Jellyfin 10.10. 
 </ul>
 
 #### Autoskip is not working
-If you can't see this buttons for your client in the dashboard:
+Autoskip (and skip button) won't work if you can't see these buttons in the dashboard for your client. See [Issue 168](https://github.com/intro-skipper/intro-skipper/issues/168).
  
 ![Player Bar](https://github.com/jumoog/intro-skipper/assets/5268791/e3a5b24c-5107-496a-ac29-2e84a42d3cb7)
  
-autoskip won't work either. See [Issue](https://github.com/intro-skipper/intro-skipper/issues/168)
