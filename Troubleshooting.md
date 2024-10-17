@@ -41,6 +41,17 @@ Set an environment variable `DOCKER_MODS=ghcr.io/intro-skipper/intro-skipper-doc
 </details>
 
 <details>
+<summary><strong>Unraid</strong></summary>
+<br />
+
+Run the following command and then restart the container:
+
+```sh
+sudo docker exec -d <container_name> chmod 666 /usr/share/jellyfin/web/index.html
+```
+</details>
+
+<details>
 <summary><strong>Hotio Docker Container</strong></summary>
 <br />
 
