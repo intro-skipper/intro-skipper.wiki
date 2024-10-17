@@ -60,23 +60,6 @@ Note: This is a persistent change that will also be applied to Jellyfin updates.
 </details>
 
 <details>
-<summary><strong>Unraid</strong></summary>
-<br />
-
-Create a script on your filesystem from the following lines
-```sh
-#!/bin/bash
-
-chown abc /usr/share/jellyfin/web/index.html
-```
-"Add another Path, Port, Variable, Label or Device"
-
-![image thumb png e0062b1e664f0d6c1f8c3bfd0a2c8435](https://github.com/jumoog/intro-skipper/assets/5268791/9c3b408f-0085-4cdc-9d0d-a3b04f9af5cd)
-
-`/mnt/user/appdata/custom-scripts/` is the location of the script you created.
-</details>
-
-<details>
 <summary><strong>Windows</strong></summary>
 <br />
 
