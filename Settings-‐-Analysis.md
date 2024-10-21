@@ -26,9 +26,6 @@
 #### Max Credit Length
 *The maximum length before a video is no longer considered credits* 
 
-### EDL Files
-*Files used by some media players to determine skipped sections during playback*
-
 ### Silence Detection
 
 ### Process Configuration
