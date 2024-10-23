@@ -52,6 +52,17 @@ sudo docker exec -d <container_name> chmod 666 /usr/share/jellyfin/web/index.htm
 </details>
 
 <details>
+<summary><strong>Proxmox</strong></summary>
+<br />
+
+Run the following command and then restart the container:
+
+```sh
+chown jellyfin /usr/share/jellyfin/web/index.html
+```
+</details>
+
+<details>
 <summary><strong>Hotio Docker Container</strong></summary>
 <br />
 
