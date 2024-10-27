@@ -3,8 +3,9 @@
 * ## [Installation][installation]
     * ### [Install the plugin][install]
     * ### [Verify the plugin][verify]
-    * ### [Jellyfin skip options][official]
     * ### [Custom FFMPEG (MacOS)][custom-ffmpeg]
+
+* ## [Jellyfin skip options][official]
 
 * ## [Plugin Settings][settings]
     * ### [Analysis][settings-analysis]
@@ -29,8 +30,9 @@
 [installation]: https://github.com/intro-skipper/intro-skipper/wiki/Installation
 [install]: https://github.com/intro-skipper/intro-skipper/wiki/Installation#step-1-install-the-plugin
 [verify]: https://github.com/intro-skipper/intro-skipper/wiki/Installation#step-2-verify-the-plugin
-[official]: https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-skip-options
 [custom-ffmpeg]: https://github.com/intro-skipper/intro-skipper/wiki/Custom-FFMPEG-(MacOS)
+
+[official]: https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-skip-options
 
 [settings]: https://github.com/intro-skipper/intro-skipper/wiki/Settings
 [settings-analysis]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Analysis
