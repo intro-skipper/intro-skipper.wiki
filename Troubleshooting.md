@@ -44,7 +44,7 @@ Set an environment variable `DOCKER_MODS=ghcr.io/intro-skipper/intro-skipper-doc
 <summary><strong>Unraid</strong></summary>
 <br />
 
-Run the following command and then restart the container:
+Run the following command, replacing <container_name> with the name of your container, and then restart the container:
 
 ```sh
 sudo docker exec -d <container_name> chmod 666 /usr/share/jellyfin/web/index.html
@@ -68,7 +68,7 @@ chown jellyfin /usr/share/jellyfin/web/index.html
 
 Temporary Fix (After Each Update):
 
-Open terminal and run the following command, replacing <container_name> with the actual name of your Jellyfin container:
+Run the following command, replacing <container_name> with the name of your container, and then restart the container:
 
 ```sh
 docker exec -d <container_name> chown hotio /usr/share/jellyfin/web/index.html
