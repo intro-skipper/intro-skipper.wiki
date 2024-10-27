@@ -66,7 +66,25 @@ chown jellyfin /usr/share/jellyfin/web/index.html
 <summary><strong>Hotio Docker Container</strong></summary>
 <br />
 
-For the Hotio Docker Container, you can find the detailed solution to permission issues in the linked GitHub discussion: [Hotio Docker Container Issue Solution](https://github.com/intro-skipper/intro-skipper/issues/198#issuecomment-2169737803).
+Temporary Fix (After Each Update):
+
+Open terminal and run the following command, replacing <container_name> with the actual name of your Jellyfin container:
+
+```sh
+docker exec -d <container_name> chown hotio /usr/share/jellyfin/web/index.html
+```
+Once completed, restart the container.
+
+Permanent Fix (Using Docker Compose):
+
+Open your docker-compose.yml file.
+Under the section for your Jellyfin container, add the following line:
+```sh
+command: chown hotio /usr/share/jellyfin/web/index.html
+```
+Save your changes and restart the container.
+
+See the [Hotio Docker Container Issue](https://github.com/intro-skipper/intro-skipper/issues/198#issuecomment-2169737803) for more details.
 </details>
 
 <details>
