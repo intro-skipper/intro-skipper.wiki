@@ -7,7 +7,7 @@ https://manifest.intro-skipper.org/manifest.json
 3. Restart Jellyfin
 ### Step 2: Verify the plugin
 4. OPTIONAL (pre 10.10): Enable automatic skipping or skip button
-    - 10.10 - See [Jellyfin skip options](https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-skip-options)
+    - 10.10 - See [Jellyfin Skip Options](https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-Skip-Options)
     - Pre-10.10
         1. Go to Dashboard -> Plugins -> Intro Skipper
         2. Check "Automatically skip intros" or "Show skip intro button" and click Save
