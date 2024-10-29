@@ -1,7 +1,7 @@
 ### Step 1: Install the plugin
 1. Add this plugin repository to your server:  
 ```
-https://manifest.intro-skipper.org/manifest.json
+https://intro-skipper.org/manifest.json
 ```
 2. Install the Intro Skipper plugin from the General section
 3. Restart Jellyfin
