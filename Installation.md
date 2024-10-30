@@ -1,4 +1,7 @@
 ### Step 1: Install the plugin
+
+*Note: It is highly recommended you install [TheTVDB](https://github.com/jellyfin/jellyfin-plugin-tvdb) from the default plugin catalog to provide unique identification of series, seasons, and individual episodes.*
+
 1. Add this plugin repository to your server:  
 ```
 https://manifest.intro-skipper.org/manifest.json
