@@ -9,12 +9,17 @@
 
 ## System requirements
 
-* The [latest](https://github.com/jellyfin/jellyfin/releases/latest) Jellyfin 10.9 release
-* Jellyfin's [fork](https://github.com/jellyfin/jellyfin-ffmpeg) of `ffmpeg` must be installed, version `6.0.1-5` or newer
-  * `jellyfin/jellyfin` 10.9.z container: preinstalled
-  * `linuxserver/jellyfin` 10.9.z container: preinstalled
-  * Debian Linux based native installs: provided by the `jellyfin-ffmpeg6` package
-  * MacOS native installs: build ffmpeg with chromaprint support ([instructions](https://github.com/intro-skipper/intro-skipper/wiki/Custom-FFMPEG-(MacOS)))
+* The latest Jellyfin 10.x [release](https://repo.jellyfin.org/)
+* Jellyfin's [fork](https://github.com/jellyfin/jellyfin-ffmpeg) of `ffmpeg` must be installed
+  * `jellyfin/jellyfin` 10.x.z container: preinstalled
+  * `linuxserver/jellyfin` 10.x.z container: preinstalled
+  * Windows / Linux native installs: provided by the [`jellyfin-ffmpeg`](https://repo.jellyfin.org/?path=/ffmpeg) package
+    * 10.10 => jellyfin-ffmpeg7
+    * 10.9 => jellyfin-ffmpeg6
+    * 10.8 => jellyfin-ffmpeg5
+  * MacOS native installs: [build ffmpeg](https://github.com/intro-skipper/intro-skipper/wiki/Custom-FFMPEG-(MacOS)) with chromaprint support
+    * 10.10 (macOS 12+) => [jellyfin-ffmpeg7](https://repo.jellyfin.org/?path=/ffmpeg/macos/latest-7.x)
+    * 10.9 (macOS 12+) => [jellyfin-ffmpeg6](https://repo.jellyfin.org/?path=/ffmpeg/macos/latest-6.x)
 
 ## Limitations
 
