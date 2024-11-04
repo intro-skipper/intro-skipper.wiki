@@ -10,7 +10,7 @@
 ## System requirements
 
 * The latest Jellyfin 10.x [release](https://repo.jellyfin.org/)
-* Jellyfin's [fork](https://github.com/jellyfin/jellyfin-ffmpeg) of `ffmpeg` must be installed
+* Jellyfin's [fork](https://github.com/jellyfin/jellyfin-ffmpeg) of `ffmpeg`
   * `jellyfin/jellyfin` 10.x.z container: preinstalled
   * `linuxserver/jellyfin` 10.x.z container: preinstalled
   * Windows / Linux native installs: provided by the [`jellyfin-ffmpeg`](https://repo.jellyfin.org/?path=/ffmpeg) package
