@@ -10,7 +10,7 @@ You have installed a plugin version that doesn't work with your Jellyfin version
 
 #### Plugin settings not saved
 - Open your [`plugins/configurations`](https://jellyfin.org/docs/general/server/plugins) folder
-- Delete any xml files named ConfusedPolarBear
+- Delete ConfusedPolarBear.Plugin.IntroSkipper.xml
 - Restart your server and try again
 
 ## Server Troubleshooting
