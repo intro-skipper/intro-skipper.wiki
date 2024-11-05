@@ -13,6 +13,9 @@ You have installed a plugin version that doesn't work with your Jellyfin version
 - Delete any xml files named ConfusedPolarBear
 - Restart your server and try again
 
+## Server Troubleshooting
+*Note: These issues do **not** apply to Media Segment Actions in Jellyfin 10.10 and compatible clients*
+
 #### Skip button is not visible
 - Verify you have successfully completed the scheduled task at least once
 - Clear your browser or client cache and reload the Jellyfin server webpage
