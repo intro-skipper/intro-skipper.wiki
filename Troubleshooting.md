@@ -8,6 +8,11 @@ You have installed a plugin version that doesn't work with your Jellyfin version
     - Dashboard -> Playback -> FFmpeg path
 - Verify that Chromaprint is enabled in ffmpeg (`--enable-chromaprint`)
 
+#### Plugin settings not saved
+- Open your [`plugins/configurations`](https://jellyfin.org/docs/general/server/plugins) folder
+- Delete any xml files named ConfusedPolarBear
+- Restart your server and try again
+
 #### Skip button is not visible
 - Verify you have successfully completed the scheduled task at least once
 - Clear your browser or client cache and reload the Jellyfin server webpage
