@@ -16,4 +16,4 @@ https://manifest.intro-skipper.org/manifest.json
         1. Go to Dashboard -> Plugins -> Intro Skipper
         2. Enable auto or button under Playback
 6. After a season has completed analyzing, play an episode(s)
-    1. Status updates are logged before analyzing each season of a show
+    1. Status is logged before analyzing each season / movie
