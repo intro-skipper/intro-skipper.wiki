@@ -18,6 +18,7 @@
 
 * ## [Troubleshooting][troubleshooting]
     * ### [Task fails instantly][task-fail]
+    * ### [Settings not saved][settings-fail]
     * ### [Button not visible][no-button]
     * ### [Auto skip no skips][no-auto-skip]
 
@@ -45,6 +46,7 @@
 
 [troubleshooting]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting
 [task-fail]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#scheduled-tasks-fail-instantly
+[settings-fail]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#plugin-settings-not-saved
 [no-button]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#skip-button-is-not-visible
 [no-auto-skip]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#autoskip-is-not-working
 
