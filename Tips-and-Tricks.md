@@ -10,7 +10,7 @@ These are **optional** suggestions to improve your experience with Intro Skipper
 - Select “Playback” and disable “Show next video info during playback”
     - Don’t forget to save your settings before leaving
 
-*This is a user setting and will need to be enabled by each individually*
+*This is a user setting and will need to be enabled for each user*
 
 
 ### Edit individual timestamps
