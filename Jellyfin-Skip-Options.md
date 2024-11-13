@@ -1,4 +1,4 @@
-**The "official" skip options are only available in 10.10+**
+**The *official* skip options are per-client and only available in 10.10+**
 
 - Open client Settings
 
