@@ -132,14 +132,14 @@ The jellyfin-server will execute as `jellyfin` user while the web files will be 
 <summary><strong>Official Android app</strong></summary>
 <br />
 
-The Android client requires using the default web player to display a button and may require clearing the app cache after installing the plugin or enabling the button. Alternatively, you may enable automatic skipping for the client or the entire server. External player support may vary and cannot be addressed through the plugin.
+The [Android TV client](https://github.com/jellyfin/jellyfin-android) requires using the default web player to display a button and may require clearing the app cache after installing the plugin or enabling the button. Alternatively, you may enable automatic skipping for the client or the entire server. External player support may vary and cannot be addressed through the plugin.
 </details>
 
 <details>
 <summary><strong>Official Android TV app</strong></summary>
 <br />
 
-The Android TV client does not support the skip button prior to Jellyfin 10.10. For Jellyfin 10.9 servers, you may either install [our modified client](https://github.com/intro-skipper/jellyfin-androidtv/releases) or enable automatic skipping for the client or the entire server.
+The [Android TV client](https://github.com/jellyfin/jellyfin-androidtv/releases) supports the skip button for Jellyfin 10.10+. For Jellyfin 10.9 servers, you may either install [our modified client](https://github.com/intro-skipper/jellyfin-androidtv/releases) or enable automatic skipping for the client or the entire server.
 </details>
 </ul>
 
