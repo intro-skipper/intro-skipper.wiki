@@ -59,3 +59,5 @@ The methods explained above are what are used in analysis, but the analysis itse
 Chromaprint is the slowest analysis method, but also has the most room for subsequent (future) optimization. The actual process under the hood is to create  markers, called fingerprints, from the audio of each episode. These fingerprints are then compared to determine a span of audio that is repeated across multiple files. This span of audio is recorded as what we call the timestamp.
 
 When you change settings, the timestamps and how they are determined are what changes. As long as the media file itself remains the same, fingerprints from past analysis are still valid. This means that even if you change how a timestamp is identified, you skip chromaprint and save all of that time.
+
+Media Segments are essentially identical to timestamps, but stored in a different database. This is the only real difference, though. The time to convert a timestamp into a segment is just the time it takes for the server to retrieve the data from the plugin.
