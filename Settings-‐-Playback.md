@@ -1,3 +1,5 @@
+**Advanced users /  10.9 and below ONLY**
+
 *These settings customize the look and feel of the UI when skipping intros / credits*
 
 *Note: Setting a skip method in the player options dialog of a client will **permanently** override the server setting for that client until that client's local storage is reset*
