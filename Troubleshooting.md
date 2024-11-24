@@ -149,7 +149,7 @@ For Jellyfin 10.9 servers, you may either install [our modified client](https://
 
 #### Autoskip is not working
 
-As on 10.10, auto skip is a client setting. See [Jellyfin Skip Options](https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-Skip-Options). This restriction only applies to 10.9 and below.
+As of Jellyfin 10.10, auto skip is a client setting. See [Jellyfin Skip Options](https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-Skip-Options). For 10.9 and below:
 
 Autoskip (and skip button) won't work if you can't see these buttons in the dashboard for your client. See [Issue 168](https://github.com/intro-skipper/intro-skipper/issues/168).
  
