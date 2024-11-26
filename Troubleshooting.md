@@ -147,11 +147,11 @@ For Jellyfin 10.9 servers, you may either install [our modified client](https://
 </details>
 </ul>
 
-#### Autoskip is not working
+#### Auto skip is not working
 
-As of Jellyfin 10.10, auto skip is a client setting. See [Jellyfin Skip Options](https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-Skip-Options). For 10.9 and below:
+As of Jellyfin 10.10, auto skip is a client setting. See [Jellyfin Skip Options](https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-Skip-Options). 
 
-Autoskip (and skip button) won't work if you can't see these buttons in the dashboard for your client. See [Issue 168](https://github.com/intro-skipper/intro-skipper/issues/168).
+For 10.9 and below, auto skip (and skip button) won't work if you can't see these buttons in the dashboard for your client. See [Issue 168](https://github.com/intro-skipper/intro-skipper/issues/168).
  
 ![Player Bar](https://github.com/jumoog/intro-skipper/assets/5268791/e3a5b24c-5107-496a-ac29-2e84a42d3cb7)
  
