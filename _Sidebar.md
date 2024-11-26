@@ -48,7 +48,7 @@
 [task-fail]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#scheduled-tasks-fail-instantly
 [settings-fail]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#plugin-settings-not-saved
 [no-button]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#skip-button-is-not-visible
-[no-auto-skip]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#autoskip-is-not-working
+[no-auto-skip]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#auto-skip-is-not-working
 
 [api]: https://github.com/intro-skipper/intro-skipper/blob/master/docs/api.md
 [api-v1]: https://github.com/intro-skipper/intro-skipper/blob/master/docs/api.md#api-version-1-default
