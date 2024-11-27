@@ -62,4 +62,4 @@ When you change settings, the timestamps and how they are determined are what ch
 
 The process of analysis becoming Media Segments runs in a single direction. Since timestamps are the result of analysis, editing timestamps will only replace the existing results with your own values. These values will not improve analysis, but will prevent future analysis from replacing them. They are also the values that will be used to generate Media Segments.
 
-Media Segments are essentially identical to timestamps, but stored in a different database. Media Segments are overwritten by timestamps, to it is better to edit the timestamps than the Media Segments to avoid lost data. The time to convert a timestamp into a segment is just the time it takes for the server to retrieve the data from the plugin and record it locally.
+Media Segments are essentially identical to timestamps, but stored in a different database. Media Segments are overwritten by timestamps, to it is better to edit the timestamps to avoid lost data. The time to convert a timestamp into a segment is just the time it takes for the server to retrieve the data from the plugin and record it locally.
