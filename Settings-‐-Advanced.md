@@ -1,5 +1,8 @@
 *These settings allow editing timestamps, excluding seasons, and clearing cache*
 
-### Support Bundle Info
+### Edit Timestamps & Fingerprints (previously *Manage Fingerprints*)
+
+### Intro Skipper Support Log (previously *Support Bundle Info*)
 *Displays a collection of important information about the server, along with errors and warnings*
-### Manage Fingerprints
+
+### Storage Usage
