@@ -20,6 +20,7 @@
     * 10.10 (macOS 12+) => [jellyfin-ffmpeg7](https://repo.jellyfin.org/?path=/ffmpeg/macos/latest-7.x)
     * 10.9 (macOS 12+) => [jellyfin-ffmpeg6](https://repo.jellyfin.org/?path=/ffmpeg/macos/latest-6.x)
     * Other => [build ffmpeg](https://github.com/intro-skipper/intro-skipper/wiki/Custom-FFMPEG-(MacOS)) with chromaprint support
+  * Gentoo Linux native installs: enable `xarblu-overlay` and install `media-video/jellyfin-ffmpeg`
 
 ## Limitations
 
