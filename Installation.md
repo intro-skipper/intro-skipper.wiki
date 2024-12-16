@@ -2,7 +2,9 @@
 
 *Note: Installing [TheTVDB](https://github.com/jellyfin/jellyfin-plugin-tvdb) from the default plugin catalog is highly recommended to provide unique identification of series, seasons, and individual episodes.*
 
-1. Add this plugin repository to your server:  
+1. Add this plugin repository to your server:
+
+In Jellyfin, go to http://localhost:8096/web/index.html#!/repositories.html and add:
 ```
 https://manifest.intro-skipper.org/manifest.json
 ```
