@@ -4,7 +4,7 @@
 
 1. Add this plugin repository to your server:
 
-In Jellyfin, go to http://localhost:8096/web/index.html#!/repositories.html and add:
+In Jellyfin, go to http://localhost:8096/web/#/dashboard/plugins/repositories and add:
 ```
 https://manifest.intro-skipper.org/manifest.json
 ```
