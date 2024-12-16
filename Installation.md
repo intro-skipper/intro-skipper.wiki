@@ -4,10 +4,12 @@
 
 1. Add this plugin repository to your server:
 
-In Jellyfin, go to http://localhost:8096/web/#/dashboard/plugins/repositories and add:
+In Jellyfin, go to http://localhost:8096/web/#/dashboard/plugins/repositories and add
 ```
 https://manifest.intro-skipper.org/manifest.json
 ```
+(if the Jellyfin server is not on your network, replace `localhost` with the server URL)
+
 2. Install the Intro Skipper plugin from the General section
 3. Restart Jellyfin
 ### Step 2: Verify the plugin
