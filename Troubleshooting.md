@@ -150,9 +150,12 @@ For Jellyfin 10.9 servers, you may either install [our modified client](https://
 <summary><strong>Tizen TV</strong></summary>
 <br />
 
+
+**Requires a TV released in 2019 or later.**
+
 *Note: The `-intros` version is no longer compatible with Intro Skipper in Jellyfin 10.10+*
 
-Requires a TV released in 2019 or later. Install the latest `10.10.z` release from https://github.com/jeppevinkel/jellyfin-tizen-builds
+Install the latest `10.10.z` release from https://github.com/jeppevinkel/jellyfin-tizen-builds
 </details>
 </ul>
 
