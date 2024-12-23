@@ -1,6 +1,6 @@
 <div align="center">
     <p>
-        <img alt="Plugin Banner" src="https://raw.githubusercontent.com/intro-skipper/intro-skipper/master/images/logo.png" />
+        <img alt="Plugin Banner" src="https://github.com/user-attachments/assets/49f29d61-179a-41d7-93da-7b8f00021fe2" />
     </p>
     <p>
         Analyzes the audio of television episodes to detect and skip over intros.
