@@ -17,6 +17,7 @@
     * ### [Edit a timestamp][tips-editor]
 
 * ## [Troubleshooting][troubleshooting]
+    * ### [Not shown in catalog][missing]
     * ### [Task fails instantly][task-fail]
     * ### [Settings not saved][settings-fail]
     * ### [Button not visible][no-button]
@@ -45,6 +46,7 @@
 [tips-editor]: https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks#editing-individual-timestamps
 
 [troubleshooting]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting
+[missing]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#plugin-not-in-catalog
 [task-fail]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#scheduled-tasks-fail-instantly
 [settings-fail]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#plugin-settings-not-saved
 [no-button]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#skip-button-is-not-visible
