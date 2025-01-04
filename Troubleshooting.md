@@ -1,3 +1,10 @@
+#### Plugin not in Catalog
+Make sure to update to the newest minor version for your Jellyfin major version.
+
+The first two numbers are the major version and the third number is the minor version
+
+*Example: Jellyfin 10.9.11 is the newest Jellyfin 10.9*
+
 #### Status NotSupported
 You have installed a plugin version that doesn't work with your Jellyfin version. For example, you can't use Jellyfin version `10.9` with Intro Skipper version `0.1.18.0`.
 
