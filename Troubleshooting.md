@@ -1,4 +1,4 @@
-#### Plugin not in Catalog
+#### No plugin in Catalog
 Make sure to update to the newest minor version for your Jellyfin major version.
 
 The first two numbers are the major version and the third number is the minor version
