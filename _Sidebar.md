@@ -17,7 +17,7 @@
     * ### [Edit a timestamp][tips-editor]
 
 * ## [Troubleshooting][troubleshooting]
-    * ### [Not shown in catalog][missing]
+    * ### [Plugin not in catalog][missing]
     * ### [Task fails instantly][task-fail]
     * ### [Settings not saved][settings-fail]
     * ### [Button not visible][no-button]
