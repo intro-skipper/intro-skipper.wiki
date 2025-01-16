@@ -23,10 +23,6 @@
     * ### [Button not visible][no-button]
     * ### [Auto skip no skips][no-auto-skip]
 
-* ## [API][api]
-    * ### [Version 1][api-v1]
-    * ### [Curl Example][api-curl]
-
 [home]: https://github.com/intro-skipper/intro-skipper/wiki/Home
 
 [installation]: https://github.com/intro-skipper/intro-skipper/wiki/Installation
@@ -51,5 +47,3 @@
 [settings-fail]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#plugin-settings-not-saved
 [no-button]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#skip-button-is-not-visible
 [no-auto-skip]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#auto-skip-is-not-working
-
-[api]: https://github.com/intro-skipper/intro-skipper/blob/master/docs/api.md
