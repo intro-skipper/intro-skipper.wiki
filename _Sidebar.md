@@ -53,5 +53,3 @@
 [no-auto-skip]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#auto-skip-is-not-working
 
 [api]: https://github.com/intro-skipper/intro-skipper/blob/master/docs/api.md
-[api-v1]: https://github.com/intro-skipper/intro-skipper/blob/master/docs/api.md#api-version-1-default
-[api-curl]: https://github.com/intro-skipper/intro-skipper/blob/master/docs/api.md#example-curl-command
