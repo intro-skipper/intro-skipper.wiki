@@ -1,11 +1,16 @@
 These are **optional** suggestions to improve your experience with Intro Skipper
 
-*You can start the “Detect Intros and Credits” scheduled task now or allow it to automatically run at the scheduled time while still being able to skip intros for any shows that contain chapters immediately.*
+### Kodi Segments
+*Installing the EDL plugin is also required to skip with Kodi*
+
+Coming Soon
+
 
 ### Clean up credits UI
-*Removes an unnecessary popup to skip based on remaining time*
-
 **This tip is automated and no longer necessary after 10.10.1**
+
+*Removes a conflicting popup to skip based on remaining time*
+
 - Open the “Settings” page under the “User” heading
 - Select “Playback” and disable “Show next video info during playback”
     - Don’t forget to save your settings before leaving
@@ -14,6 +19,8 @@ These are **optional** suggestions to improve your experience with Intro Skipper
 
 
 ### Edit individual timestamps
+ **This tip is superseded by Segment Editor after 10.10**
+
 *This allows manually editing the intro / credits timestamp for a single episode*
 - Open the series and select the season containing the episode
 - Click the 3 dots at the far right of the episode to edit
@@ -25,9 +32,10 @@ These are **optional** suggestions to improve your experience with Intro Skipper
 - Don’t forget to save the metadata to apply your changes
 
 ### Quick start scan
+**This trick is no longer available or necessary after 10.8**
+
 *This is a trick to get intro skipping up and running ASAP*
 
-**This trick is no longer available or necessary after 10.8**
 - In the plugin settings, open the “Process Configuration” section
 - Uncheck “Chromaprint analysis” and save your settings
 - Open the “Scheduled Tasks” menu and run “Detect Intros”
