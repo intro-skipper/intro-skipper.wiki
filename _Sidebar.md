@@ -17,7 +17,7 @@
     * ### [Edit a timestamp][tips-editor]
 
 * ## [Troubleshooting][troubleshooting]
-    * ### [Two buttons in JMP][doubles]
+    * ### [Two skips in JMP][doubles]
     * ### [Install is missing][missing]
     * ### [Task fails instantly][task-fail]
     * ### [Settings not saved][settings-fail]
