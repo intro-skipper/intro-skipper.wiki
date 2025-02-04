@@ -1,5 +1,5 @@
 #### Two buttons in Jellyfin Media Player
-Jellyfin Media Player ships with a local of the obsolete injection script
+Jellyfin Media Player ships with a local copy of the obsolete injection script
 
 - Open Settings in Jellyfin Media Player and select `Client Settings`
 - Scroll down near the bottom and locate the `Plugins` section
