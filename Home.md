@@ -61,7 +61,7 @@ Chromaprint is the slowest analysis method, but also has the most room for subse
 
 When you change settings, the timestamps and how they are determined are what changes. As long as the media file itself remains the same, fingerprints from past analysis are still valid. This means that even if you change how a timestamp is identified, you skip chromaprint and save all of that time.
 
-The process of analysis becoming Media Segments runs in a single direction. Since timestamps are the result of analysis, editing timestamps will only replace the existing results with your own values. These values will not improve analysis, but will not be recreated unless the cache is cleared for the edited episodes (or no cache exists, such as recaps and previews). They are also the values that will be used to generate Media Segments.
+The process of analysis becoming Media Segments runs in a single direction. Since timestamps are the result of analysis, editing timestamps will only replace the existing results with your own values. These values will not improve analysis, but will not be recreated unless the cache is cleared for the edited items (or no cache exists, such as recaps and previews). These values are then used to generate Media Segments.
 
 Media Segments are essentially identical to timestamps, but stored in a different database. Media Segments are overwritten by timestamps, so a routine scan could overwrite any changes performed directly to Media Segments. This means that the item needs to be excluded from scans or the timestamp should be edited.
 
