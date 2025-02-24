@@ -8,6 +8,6 @@
 
 - Scroll to the bottom of Advanced
 
-*Note: When using the intro-skipper button or auto skip, set these options to "None" to avoid conflicts.*
+*Note: When using the server-side auto skip, set these options to "None" to avoid conflicts.*
 
 ![Screenshot_20241026_231321_Jellyfin](https://github.com/user-attachments/assets/fa287c0d-5a9e-4121-9a95-14c014846d6b)
