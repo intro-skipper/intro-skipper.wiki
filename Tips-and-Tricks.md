@@ -1,9 +1,7 @@
 These are **optional** suggestions to improve your experience with Intro Skipper
 
 ### Kodi Segments
-*Installing the EDL plugin is also required to skip with Kodi*
-
-Coming Soon
+*Installing the EDL plugin is required to skip with Kodi*
 
 
 ### Clean up credits UI
