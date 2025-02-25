@@ -21,3 +21,5 @@ https://manifest.intro-skipper.org/manifest.json
         2. Enable auto or button under Playback
 6. After a season has completed analyzing, play an episode(s)
     1. Status is logged before analyzing each season / movie
+7. If a button was set and doesn’t appear, try clearing cache
+    1. Press CTRL (Win) / CMD (Mac) and F5 to reload the page
