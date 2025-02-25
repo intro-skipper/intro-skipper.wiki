@@ -1,7 +1,7 @@
 These are **optional** suggestions to improve your experience with Intro Skipper
 
 ### Kodi Segments
-*[Install the EDL plugin](https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks) and use Kodi in native mode*
+[Install the EDL plugin](https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks) to convert segments and use Kodi in *native mode*
 
 
 ### Clean up credits UI
