@@ -15,7 +15,7 @@ https://manifest.intro-skipper.org/manifest.json
 ### Step 2: Verify the plugin
 4. Go to Dashboard -> Scheduled Tasks -> Click the play button for analysis (detection)
 5. OPTIONAL: Enable an automatic or button skipping setting
-    - 10.10 - See [Jellyfin Skip Options](https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-Skip-Options)
+    - 10.10+ - See [Jellyfin Skip Options](https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-Skip-Options)
     - Pre-10.10
         1. Go to Dashboard -> Plugins -> Intro Skipper
         2. Enable auto or button under Playback
