@@ -24,6 +24,6 @@ https://manifest.intro-skipper.org/manifest.json
 7. If you are sure a button was enabled, but does no appear:
     1. Press CTRL (Win) / CMD (Mac) and F5 to reload
     2. Open the Dashboard and force a segment refresh
-        a. Navigate to the `Scheduled Tasks`
-        b. Scroll down to the `Library` section
-        c. Run the `Media Segment Scan` task
+        1. Navigate to the `Scheduled Tasks`
+        2. Scroll down to the `Library` section
+        3. Run the `Media Segment Scan` task
