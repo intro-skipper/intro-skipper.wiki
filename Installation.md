@@ -21,9 +21,9 @@ https://manifest.intro-skipper.org/manifest.json
         2. Enable auto or button under Playback
 6. After a season has completed analyzing, play an episode(s)
     1. Status is logged before analyzing each season / movie
-7. If you are sure a button was enabled, but does no appear:
-    1. Press CTRL (Win) / CMD (Mac) and F5 to reload
-    2. Open the Dashboard and force a segment refresh
+7. If you are sure a button was enabled, but it does not appear:
+    1. Press CTRL (Win) / CMD (Mac) and F5 to reload cache
+    2. 10.10+: Open Dashboard and force a segment refresh
         1. Navigate to the `Scheduled Tasks`
         2. Scroll down to the `Library` section
         3. Run the `Media Segment Scan` task
