@@ -184,5 +184,5 @@ Server-side auto skip (and the 10.9 or below skip button) won't work if you can'
 
 ![Player Bar](https://github.com/user-attachments/assets/9ad5d2c4-38cb-425b-a5b2-5d0e4148629b)
 
-Clients known to not support auto skipping include Kodi, Roku, and some third-party iOS clients.
+Clients known to not support auto skipping include Kodi, Roku, and some third-party iOS clients. These clients may still support alternative skip methods.
  
