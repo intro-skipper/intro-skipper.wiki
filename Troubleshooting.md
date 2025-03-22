@@ -180,7 +180,9 @@ Install the latest `10.10.z` release from https://github.com/jeppevinkel/jellyfi
 
 As of Jellyfin 10.10, auto skip is a client setting. See [Jellyfin Skip Options](https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-Skip-Options). 
 
-For 10.9 and below, auto skip (and skip button) won't work if you can't see these buttons in the dashboard for your client. See [Issue 168](https://github.com/intro-skipper/intro-skipper/issues/168).
+Server-side auto skip (and the 10.9 or below skip button) won't work if you can't see these buttons in the dashboard for your client. See [Issue 168](https://github.com/intro-skipper/intro-skipper/issues/168).
 
 ![Player Bar](https://github.com/user-attachments/assets/9ad5d2c4-38cb-425b-a5b2-5d0e4148629b)
+
+Clients known to not support auto skipping include Kodi, Roku, and some third-party iOS clients.
  
