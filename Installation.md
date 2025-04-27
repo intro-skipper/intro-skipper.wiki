@@ -10,7 +10,7 @@ https://manifest.intro-skipper.org/manifest.json
 ```
 *If the Jellyfin server is not on your network, replace `localhost` with the server URL*
 
-2. Install the Intro Skipper plugin from the General section
+2. Install the Intro Skipper plugin from the `Intro-Skipper` section
 3. Restart Jellyfin
 ### Step 2: Verify the plugin
 4. Go to Dashboard -> Scheduled Tasks -> Click the play button for analysis (detection)
