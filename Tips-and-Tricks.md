@@ -17,7 +17,7 @@ These are **optional** suggestions to improve your experience with Intro Skipper
 
 
 ### Edit individual timestamps
- **This tip is superseded by Segment Editor after 10.10**
+ **This tip has been replaced with Segment Editor after 10.10**
 
 *This allows manually editing the intro / credits timestamp for a single episode*
 - Open the series and select the season containing the episode
