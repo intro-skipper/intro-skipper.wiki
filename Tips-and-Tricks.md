@@ -3,8 +3,9 @@ These are **optional** suggestions to improve your experience with Intro Skipper
 ### Kodi Segments
 [Install the EDL plugin](https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks) to convert segments and use Kodi in *native mode*
 
+## Obsolete tips and tricks
 <details>
-<summary>Obsolete tips and tricks for older Jellyfin versions</summary>
+<summary>Incompatible with current Jellyfin versions</summary>
 
 ### Clean up credits UI
 **This tip is automated and no longer necessary after 10.10.1**
