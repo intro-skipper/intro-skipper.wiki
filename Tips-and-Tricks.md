@@ -3,6 +3,8 @@ These are **optional** suggestions to improve your experience with Intro Skipper
 ### Kodi Segments
 [Install the EDL plugin](https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks) to convert segments and use Kodi in *native mode*
 
+<details>
+<summary>Tips and tricks not compatible with Jellyfin 10.10+</summary>
 
 ### Clean up credits UI
 **This tip is automated and no longer necessary after 10.10.1**
@@ -40,3 +42,4 @@ These are **optional** suggestions to improve your experience with Intro Skipper
     - Wait for the task to complete before proceeding
 - Return to the plugin settings and enable “Chromaprint analysis”
     - Don’t forget to save your settings before leaving
+</details>
