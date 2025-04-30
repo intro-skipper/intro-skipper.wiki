@@ -33,10 +33,7 @@ You have installed a plugin version that doesn't work with your Jellyfin version
 #### Skip button is not visible
 - Verify you have successfully completed the scheduled task at least once
 - Clear your browser or client cache and reload the Jellyfin server webpage
-- 10.10+:
-    - Try the steps listed in the [verification](https://github.com/intro-skipper/intro-skipper/wiki/Installation#step-2-verify-the-plugin) section of the install guide
-- Pre-10.10:
-    - Fix any permission mismatches between the web folder and server
+- Try the steps listed in the [verification](https://github.com/intro-skipper/intro-skipper/wiki/Installation#step-2-verify-the-plugin) section of the main install guide
 
 <ul>
 
