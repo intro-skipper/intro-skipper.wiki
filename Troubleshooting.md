@@ -28,8 +28,8 @@ You have installed a plugin version that doesn't work with your Jellyfin version
 - Restart your server and try again
 
 ## Obsolete troubleshooting
-<summary>
-<details>Incompatible with current Jellyfin versions</summary>
+<deatils>
+<summary>Incompatible with current Jellyfin versions</summary>
 
 #### Skip button is not visible
 - Verify you have successfully completed the scheduled task at least once
