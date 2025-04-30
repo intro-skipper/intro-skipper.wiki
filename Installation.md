@@ -15,15 +15,12 @@ https://manifest.intro-skipper.org/manifest.json
 ### Step 2: Verify the plugin
 4. Go to Dashboard -> Scheduled Tasks -> Click the play button for analysis (detection)
 5. OPTIONAL: Enable an automatic or button skipping setting
-    - 10.10+ - See [Jellyfin Skip Options](https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-Skip-Options)
-    - Pre-10.10
-        1. Go to Dashboard -> Plugins -> Intro Skipper
-        2. Enable auto or button under Playback
+    - See [Jellyfin Skip Options](https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-Skip-Options)
 6. After a season has completed analyzing, play an episode(s)
     1. Status is logged before analyzing each season / movie
 7. If you are sure a button was enabled, but it does not appear:
     1. Press CTRL (Win) / CMD (Mac) and F5 to reload cache
-    2. 10.10+: Open Dashboard and force a segment refresh
+    2. Open Dashboard and force a segment database refresh
         1. Navigate to the `Scheduled Tasks`
         2. Scroll down to the `Library` section
         3. Run the `Media Segment Scan` task
