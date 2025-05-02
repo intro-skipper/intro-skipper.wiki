@@ -9,6 +9,7 @@
 
 * ## [Plugin Settings][settings]
     * ### [Analysis][settings-analysis]
+    * ### [Playback][settings-playback]
     * ### [Advanced][settings-advanced]
 
 * ## [Tips and Tricks][tips-tricks]
@@ -34,6 +35,7 @@
 
 [settings]: https://github.com/intro-skipper/intro-skipper/wiki/Settings
 [settings-analysis]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Analysis
+[settings-playback]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Playback
 [settings-advanced]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Advanced
 
 [tips-tricks]: https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks
