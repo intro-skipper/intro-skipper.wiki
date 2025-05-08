@@ -1,8 +1,8 @@
 This box includes all of the settings used to customize how a segment is identified as an intro, credits, recap, etc.
 
-### Modify Segment Parameters
+### Modify Analysis Parameters
 
-This section allows fine-tuning the specific segments that will be identified during analysis. This section also includes the parameters used to determine what is considered a valid segment (i.e. the percentage and runtime)
+This section allows fine-tuning the specific settings for how segments will be identified during analysis. This includes the specific values used to determine what is considered a valid segment (i.e. the percentage and runtime)
 
 ### Silence Detection Options
 
