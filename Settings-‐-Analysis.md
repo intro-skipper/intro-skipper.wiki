@@ -1,4 +1,4 @@
-This box includes all of the settings used to customize how a segment is identified as an intro, credits, recap, etc.
+This box includes all of the settings used to customize when and how a segment is identified as an intro, credits, recap, etc.
 
 ### Modify Analysis Parameters
 
