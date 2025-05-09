@@ -1,9 +1,5 @@
 #### Two buttons in Jellyfin Media Player
-Jellyfin Media Player ships with a local copy of the obsolete injection script
-
-- Open Settings in Jellyfin Media Player and select `Client Settings`
-- Scroll down near the bottom and locate the `Plugins` section
-- Uncheck the box for `Skip Intro` to remove the second button
+Update to the lastest version of Jellyfin Media Player.
 
 #### Plugin not shown in Catalog
 Make sure to update to the newest minor version for your Jellyfin major version.
