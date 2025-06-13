@@ -6,7 +6,7 @@
 
 In Jellyfin, go to http://localhost:8096/web/#/dashboard/plugins/repositories and add
 ```
-https://manifest.intro-skipper.org/manifest.json
+https://intro-skipper.org/manifest.json
 ```
 *If the Jellyfin server is not on your network, replace `localhost` with the server URL*
 
