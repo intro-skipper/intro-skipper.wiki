@@ -17,6 +17,7 @@
     * ### [Edit a timestamp][tips-editor]
 
 * ## [Troubleshooting][troubleshooting]
+    * ### [No intros detected][zeroes]
     * ### [Two skips in JMP][doubles]
     * ### [Install is missing][missing]
     * ### [Task fails instantly][task-fail]
@@ -43,6 +44,7 @@
 [tips-editor]: https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks#editing-individual-timestamps
 
 [troubleshooting]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting
+[zeroes]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#no-intros-detected-or-all-timestamps-0
 [doubles]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#two-buttons-in-jellyfin-media-player
 [missing]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#plugin-not-shown-in-catalog
 [task-fail]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#scheduled-tasks-fail-instantly
