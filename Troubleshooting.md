@@ -1,3 +1,11 @@
+#### No intros detected or all timestamps 0
+- If the videos contain chapters, try adjusting the regex under "Chapter Detection Options" for the chapter names
+- If most videos do not have chapters, enable "Prefer Chromaprint Analysis" under "Modify Analysis Parameters"
+- If only specific seasons (or shows) are missing chapters, scroll to the "Edit Timestamps & Fingerprints" section
+    - Select a show and season without chapters
+    - Select the "Chromaprint" option under "Introduction analysis"
+    - Click the "Apply to season" button to save
+
 #### Two buttons in Jellyfin Media Player
 Update to the lastest version of Jellyfin Media Player.
 
