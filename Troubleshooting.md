@@ -27,6 +27,7 @@ You have installed a plugin version that doesn't work with your Jellyfin version
 - Verify that Chromaprint is enabled in ffmpeg (`--enable-chromaprint`)
 
 #### SQLite Error
+The Plugin Database is broken. Restore it by following these steps:
 - Stop Jellyfin
 - Go to `config\data\introskipper` in your Jellyfin data folder and delete `introskipper.db`
 - Restart Jellyfin
