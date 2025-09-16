@@ -18,11 +18,11 @@
 
 * ## [Troubleshooting][troubleshooting]
     * ### [No intros detected][zeroes]
-    * ### [Two skips in JMP][doubles]
+    * ### [SQLite Error][sqlite-error]
     * ### [Install is missing][missing]
     * ### [Task fails instantly][task-fail]
     * ### [Settings not saved][settings-fail]
-    * ### [SQLite Error][sqlite-error]
+    * ### [Two skips in JMP][doubles]
     * ### [Button not visible][no-button]
     * ### [Auto skip no skips][no-auto-skip]
 
