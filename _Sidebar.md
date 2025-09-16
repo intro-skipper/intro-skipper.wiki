@@ -22,6 +22,7 @@
     * ### [Install is missing][missing]
     * ### [Task fails instantly][task-fail]
     * ### [Settings not saved][settings-fail]
+    * ### [SQLite Error][sqlite-error]
     * ### [Button not visible][no-button]
     * ### [Auto skip no skips][no-auto-skip]
 
@@ -49,5 +50,6 @@
 [missing]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#plugin-not-shown-in-catalog
 [task-fail]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#scheduled-tasks-fail-instantly
 [settings-fail]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#plugin-settings-not-saved
+[sqlite-error]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#sqlite-error
 [no-button]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#skip-button-is-not-visible
 [no-auto-skip]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#auto-skip-is-not-working
