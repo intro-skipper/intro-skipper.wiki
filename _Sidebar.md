@@ -46,10 +46,10 @@
 
 [troubleshooting]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting
 [zeroes]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#no-intros-detected-or-all-timestamps-0
-[doubles]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#two-buttons-in-jellyfin-media-player
+[sqlite-error]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#sqlite-error
 [missing]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#plugin-not-shown-in-catalog
 [task-fail]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#scheduled-tasks-fail-instantly
 [settings-fail]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#plugin-settings-not-saved
-[sqlite-error]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#sqlite-error
+[doubles]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#two-buttons-in-jellyfin-media-player
 [no-button]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#skip-button-is-not-visible
 [no-auto-skip]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#auto-skip-is-not-working
