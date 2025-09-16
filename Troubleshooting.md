@@ -26,6 +26,13 @@ You have installed a plugin version that doesn't work with your Jellyfin version
     - Dashboard -> Playback -> FFmpeg path
 - Verify that Chromaprint is enabled in ffmpeg (`--enable-chromaprint`)
 
+#### SQLite Error
+- Stop Jellyfin
+- Go to `config\data\introskipper` in your Jellyfin data folder and delete `introskipper.db`
+- Restart Jellyfin
+- Open IntroSkipper Settings and enable `Regenerate All Media Segments on Next Run`
+- Run the `Detect and Analyze Media Segments` task from Dashboard
+
 ## Obsolete troubleshooting
 <details>
 <summary>Incompatible with current Jellyfin versions</summary>
