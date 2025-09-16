@@ -6,8 +6,13 @@
     - Select the "Chromaprint" option under "Introduction analysis"
     - Click the "Apply to season" button to save
 
-#### Two buttons in Jellyfin Media Player
-Update to the lastest version of Jellyfin Media Player.
+#### SQLite Error
+The Plugin Database is broken. Restore it by following these steps:
+- Stop Jellyfin
+- Go to `config\data\introskipper` in your Jellyfin data folder and delete `introskipper.db`
+- Restart Jellyfin
+- Open IntroSkipper Settings and enable `Regenerate All Media Segments on Next Run`
+- Run the `Detect and Analyze Media Segments` task from Dashboard
 
 #### Plugin not shown in Catalog
 Make sure to update to the newest minor version for your Jellyfin major version.
@@ -26,17 +31,12 @@ You have installed a plugin version that doesn't work with your Jellyfin version
     - Dashboard -> Playback -> FFmpeg path
 - Verify that Chromaprint is enabled in ffmpeg (`--enable-chromaprint`)
 
-#### SQLite Error
-The Plugin Database is broken. Restore it by following these steps:
-- Stop Jellyfin
-- Go to `config\data\introskipper` in your Jellyfin data folder and delete `introskipper.db`
-- Restart Jellyfin
-- Open IntroSkipper Settings and enable `Regenerate All Media Segments on Next Run`
-- Run the `Detect and Analyze Media Segments` task from Dashboard
-
 ## Obsolete troubleshooting
 <details>
 <summary>Incompatible with current Jellyfin versions</summary>
+
+#### Two buttons in Jellyfin Media Player
+Update to the lastest version of Jellyfin Media Player.
 
 #### Skip button is not visible
 - Verify you have successfully completed the scheduled task at least once
