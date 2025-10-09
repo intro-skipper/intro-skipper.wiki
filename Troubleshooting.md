@@ -31,7 +31,7 @@ You have installed a plugin version that doesn't work with your Jellyfin version
     - Dashboard -> Playback -> FFmpeg path
 - Verify that Chromaprint is enabled in ffmpeg (`--enable-chromaprint`)
 
-#### Issue with Tizen not browser
+#### Issue with Tizen (but not browser)
 
 Try updating to a newer Tizen build using https://github.com/jeppevinkel/jellyfin-tizen-builds
 
