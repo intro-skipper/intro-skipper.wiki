@@ -1,10 +1,10 @@
 First, make sure to select the desired show under Select TV series / movie to manage
 
-You will then need to select a season under Select season to manage. Due to the way Jellyfin handles media, each season is treated as a separate item
+You will then need to select a season under Select season to manage. Due to the way Jellyfin handles media, each season is treated as a separate item and has to be set individually.
 
-You can select the analysis types that will be used in the Analyzer actions section. If the season does not have chapters or they are inaccurate, try setting Chromaprint. If you would like to manually set the timestamps, it is best to select None here.After making changes, make sure to use the Scan season button just abve the Fingerprint Visualizer to apply them.
+You can select the analysis types that will be used in the Analyzer actions section. If the season does not have chapters or they are inaccurate, try setting Chromaprint here. If you would like to manually set the timestamps, it is best to select None here. After making changes, make sure to use the Scan season button just abve the Fingerprint Visualizer to apply them.
 
-Shows must be edited as pairs, which are selected under Select a first and second episode
+Shows must be edited as pairs, which are selected under Select a first and second episode. Once both episodes are selected, more options will appear along with any current settings for them.
 
 Each pair of shows will display the current timestamps in the Introduction timestamp editor. Clicking a value will display the current timestamp in seconds and can be edited, as needed. Once you are done editing, make sure to Update timestamps just above the Fingerprint Visualizer.
 
