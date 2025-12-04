@@ -46,6 +46,7 @@ These parameters can be configured in the plugin settings under `Modify Segment 
 
 * ### Chromaprint
 * Chromaprint is an FFmpeg extension that allows comparing audio between files to find matching segments. By comparing multiple files, recurring audio clips can be detected and processed to find likely matches for intros, credits, and other common uses of specific audio clips.
+    * A more detailed explanation can be found at https://oxygene.sk/2011/01/how-does-chromaprint-work/
 
 * ### Black frame
 * The blackframe filter in FFmpeg is a video filter that detects black (or nearly black) frames within a video stream. This filter itself doesn't directly relate to decoding, whether hardware or software. but rather to the analysis of video frames for a specific characteristic (in this case, black frames). All the processing is always done by the CPU.
