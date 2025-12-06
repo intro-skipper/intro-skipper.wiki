@@ -24,3 +24,7 @@ https://intro-skipper.org/manifest.json
         1. Navigate to the `Scheduled Tasks`
         2. Scroll down to the `Library` section
         3. Run the `Media Segment Scan` task
+8. Confirm that timestamps were saved during analysis
+    1. Open the Intro Skipper plugin settings
+    2. Scroll to Edit Timestamps & Fingerprints
+    3. Select the show, season, and episodes
