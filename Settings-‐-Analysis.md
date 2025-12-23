@@ -28,6 +28,9 @@ This section allows configuring silence detection, such as the specific amount o
 
 This section allows configuring what is considered a black frame, such as the amount of darkness and amount of the frame that contains it.
 
+- Use chapter markers for credits detection
+    - Attempts to combine black frame detection with chapter markers to better avoid false positive results.
+
 ### Chapter Detection Options
 
 This section allows modifying the regex (regular expression) values used to pick valid chapters.
