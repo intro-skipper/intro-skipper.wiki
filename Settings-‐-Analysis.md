@@ -7,7 +7,6 @@ This section allows fine-tuning the specific settings for how segments will be i
 - Prefer Chromaprint Analysis
     - Skips using chapters for analysis to provide more accurate results, but at the cost of longer processing times.
 
-
 - Ignore duration limits for chapters
     - Favors the length of the chapter over the duration settings to prevent discarding unusually long valid segments. 
 
@@ -27,6 +26,9 @@ This section allows configuring silence detection, such as the specific amount o
 ### Black Frame Detection Options
 
 This section allows configuring what is considered a black frame, such as the amount of darkness and amount of the frame that contains it.
+
+- Use alternative black frame analyzer (experimental)
+    - Uses a newer method of blackframe detection that may improve results, but has not been tested as thoroughly.
 
 - Use chapter markers for credits detection
     - Attempts to combine black frame detection with chapter markers to better avoid false positive results.
