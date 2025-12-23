@@ -11,9 +11,18 @@ This section allows fine-tuning the specific settings for how segments will be i
 - Ignore duration limits for chapters
     - Favors the length of the chapter over the duration settings to prevent discarding unusually long valid segments. 
 
-### Silence Detection Options
+### Detection Adjustment Options
 
-This section allows configuring what is considered silence, such as the specific amount of noise allowed and length.
+This section allows configuring silence detection, such as the specific amount of noise allowed and length, and other specialized options.
+
+- Enable silence detection
+    - Attempts to use extended periods of silence to determine common breaks typically placed after intros or before credits.
+
+- Enable keyframe snapping
+    - Favors internal video markers that allow for a smoother transition when skipping from one point to another.
+
+- Segment Offset Adjustment
+    - Allows setting a predetermined amount of a segment that will still play when skipping based on number of seconds.
 
 ### Black Frame Detection Options
 
