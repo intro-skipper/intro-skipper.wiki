@@ -37,6 +37,24 @@ This section allows configuring what is considered a black frame, such as the am
 
 This section allows modifying the regex (regular expression) values used to pick valid chapters.
 
+All regex defaults begin with `(^|\s)` and end with `(?!\sEnd)` and `(\s|$)` or `(\s|:|$)`
+
+- Introductions
+    - `(Intro|Introduction|OP|Opening)`
+
+- Credits
+    - `(Credits?|ED|Ending|Outro)`
+
+- Preview
+    - `(Preview|PV|Sneak\s?Peek|Coming\s?(Up|Soon)|Next\s+(time|on|episode)|Extra|Teaser|Trailer)`
+
+- Recaps
+    - `(Re?cap|Sum{1,2}ary|Prev(ious(ly)?)?|(Last|Earlier)(\s\w+)?|Catch[ -]up)`
+
+- Commercials
+    - `(Ad(vert(isement)?)?|Commercial)`
+
+
 ### FFmpeg Process / Advanced
 
 This section is primarily used for debugging and includes options to change the default FFmpeg configuration, including the number of parallel tasks and priority. It is not recommended to change these settings, unless instructed.
