@@ -24,7 +24,6 @@
     * ### [Settings not saved][settings-fail]
     * ### [Two skips in JMP][doubles]
     * ### [Button not visible][no-button]
-    * ### [Auto skip no skips][no-auto-skip]
 
 [home]: https://github.com/intro-skipper/intro-skipper/wiki/Home
 
@@ -52,4 +51,3 @@
 [settings-fail]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#plugin-settings-not-saved
 [doubles]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#two-buttons-in-jellyfin-media-player
 [no-button]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#skip-button-is-not-visible
-[no-auto-skip]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#auto-skip-is-not-working
