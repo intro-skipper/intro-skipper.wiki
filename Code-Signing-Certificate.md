@@ -1,4 +1,4 @@
-The IntroSkipper.dll is signed with the following code signing certificate (since 2026):
+The IntroSkipper.dll is signed with the following code signing certificate (since 2026 v1.10.11.13):
 
 ```
       S/N: 5D14E786F564C7D4951C2C1A
