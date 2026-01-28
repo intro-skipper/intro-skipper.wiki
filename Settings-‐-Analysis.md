@@ -23,6 +23,9 @@ This section allows configuring silence detection, such as the specific amount o
 - Segment Offset Adjustment
     - Allows setting a predetermined amount of a segment that will still play when skipping based on number of seconds.
 
+- Ignore intros for first episode of a season
+    - Allows the first intro of a season to be played without impacting analysis by preventing retrieval of the segment data.
+
 ### Black Frame Detection Options
 
 This section allows configuring what is considered a black frame, such as the amount of darkness and amount of the frame that contains it.
