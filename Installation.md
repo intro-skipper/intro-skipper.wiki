@@ -35,6 +35,7 @@ In Jellyfin, go to <http://localhost:8096/web/#/dashboard/plugins/repositories> 
 
 The IntroSkipper.dll is signed with the following code signing certificate (since 2026 v1.10.11.13):
 
+```
       S/N: 5D14E786F564C7D4951C2C1A
    Issuer: CN=GlobalSign GCC R45 CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE
   Subject: CN=SignPath Foundation, O=SignPath Foundation, L=Lewes, S=Delaware, C=US
@@ -44,3 +45,4 @@ The IntroSkipper.dll is signed with the following code signing certificate (sinc
   keygrip: 5FF5E33344CFAB88EF280C816D360403CA302E40
 notBefore: 2025-12-22 16:45:49
  notAfter: 2027-09-07 19:23:55
+```
