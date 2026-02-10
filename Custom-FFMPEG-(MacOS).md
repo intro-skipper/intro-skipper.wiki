@@ -12,7 +12,7 @@ brew install homebrew-ffmpeg/ffmpeg/ffmpeg --with-chromaprint
 brew link --overwrite ffmpeg
 ```
 
-2. Open ~/.config/jellyfin/encoding.xml and add or edit the following lines
+1. Open ~/.config/jellyfin/encoding.xml and add or edit the following lines
     - Replace [FFMPEG_PATH] with the path returned by `whereis ffmpeg`
 
 ```

@@ -1,13 +1,16 @@
 #### No intros detected or all timestamps 0
+
 - If the videos contain chapters, try adjusting the regex under "Chapter Detection Options" for the chapter names
 - If most videos do not have chapters, enable "Prefer Chromaprint Analysis" under "Modify Analysis Parameters"
 - If only specific seasons (or shows) are missing chapters, scroll to the "Edit Timestamps & Fingerprints" section
-    - Select a show and season without chapters
-    - Select the "Chromaprint" option under "Introduction analysis"
-    - Click the "Apply to season" button to save
+  - Select a show and season without chapters
+  - Select the "Chromaprint" option under "Introduction analysis"
+  - Click the "Apply to season" button to save
 
 #### SQLite Error
+
 The Plugin Database is broken. Restore it by following these steps:
+
 - Stop Jellyfin
 - Go to `config\data\introskipper` in your Jellyfin data folder and delete `introskipper.db`
 - Restart Jellyfin
@@ -15,6 +18,7 @@ The Plugin Database is broken. Restore it by following these steps:
 - Run the `Detect and Analyze Media Segments` task from Dashboard
 
 #### Plugin not shown in Catalog
+
 Make sure to update to the newest minor version for your Jellyfin major version.
 
 The first two numbers are the major version and the third number is the minor version
@@ -22,27 +26,32 @@ The first two numbers are the major version and the third number is the minor ve
 *Example: Jellyfin 10.9.11 is the newest Jellyfin 10.9*
 
 #### Status NotSupported
+
 You have installed a plugin version that doesn't work with your Jellyfin version. For example, you can't use Jellyfin version `10.9` with Intro Skipper version `0.1.18.0`.
 
 #### Scheduled tasks fail instantly
+
 - Verify that Intro Skipper can detect ffmpeg with Chromaprint
-    - Dashboard -> Plugins -> Intro Skipper -> Support Bundle Info
+  - Dashboard -> Plugins -> Intro Skipper -> Support Bundle Info
 - Verify that ffmpeg is installed and detected by jellyfin
-    - Dashboard -> Playback -> FFmpeg path
+  - Dashboard -> Playback -> FFmpeg path
 - Verify that Chromaprint is enabled in ffmpeg (`--enable-chromaprint`)
 
 #### Issue with Tizen (but not browser)
 
-Try updating to a newer Tizen build using https://github.com/jeppevinkel/jellyfin-tizen-builds
+Try updating to a newer Tizen build using <https://github.com/jeppevinkel/jellyfin-tizen-builds>
 
 ## Obsolete troubleshooting
+
 <details>
 <summary>Incompatible with current Jellyfin versions</summary>
 
 #### Two buttons in Jellyfin Media Player
+
 Update to the lastest version of Jellyfin Media Player.
 
 #### Skip button is not visible
+
 - Verify you have successfully completed the scheduled task at least once
 - Clear your browser or client cache and reload the Jellyfin server webpage
 - Try the steps listed in the [verification](https://github.com/intro-skipper/intro-skipper/wiki/Installation#step-2-verify-the-plugin) section of the main install guide
@@ -50,6 +59,7 @@ Update to the lastest version of Jellyfin Media Player.
 <ul>
 
 #### Official Jellyfin Docker
+
 <details>
 <br />
 
@@ -57,11 +67,12 @@ The container is being run as a non-root user while having been built as a root 
 </details>
 
 #### LinuxServer Docker Container
+
 <details>
 <br />
 
 Set an environment variable `DOCKER_MODS=ghcr.io/intro-skipper/intro-skipper-docker-mod` to ensure the permissions are set correctly for the skip button:
-    
+
 ```yaml
     services:
       jellyfin:
@@ -73,9 +84,11 @@ Set an environment variable `DOCKER_MODS=ghcr.io/intro-skipper/intro-skipper-doc
           - TZ=Etc/UTC
           - DOCKER_MODS=ghcr.io/intro-skipper/intro-skipper-docker-mod
 ```
+
 </details>
 
 #### Unraid
+
 <details>
 <br />
 
@@ -84,9 +97,11 @@ Run the following command, replacing <container_name> with the name of your cont
 ```sh
 sudo docker exec -d <container_name> chmod 666 /usr/share/jellyfin/web/index.html
 ```
+
 </details>
 
 #### Proxmox
+
 <details>
 <br />
 
@@ -95,9 +110,11 @@ Run the following command and then restart the container:
 ```sh
 chown jellyfin /usr/share/jellyfin/web/index.html
 ```
+
 </details>
 
 #### Hotio Docker Container
+
 <details>
 <br />
 
@@ -108,33 +125,39 @@ Run the following command, replacing <container_name> with the name of your cont
 ```sh
 docker exec -d <container_name> chown hotio /usr/share/jellyfin/web/index.html
 ```
+
 Once completed, restart the container.
 
 Permanent Fix (Using Docker Compose):
 
 Open your docker-compose.yml file.
 Under the section for your Jellyfin container, add the following line:
+
 ```sh
 command: chown hotio /usr/share/jellyfin/web/index.html
 ```
+
 Save your changes and restart the container.
 
 See the [Hotio Docker Container Issue](https://github.com/intro-skipper/intro-skipper/issues/198#issuecomment-2169737803) for more details.
 </details>
 
 #### Ubuntu/Debian
+
 <details>
 <br />
 
 Run the following command to fix the permissions on `index.html`:
- 
+
 ```sh
 sudo dpkg-statoverride --update --add jellyfin root 0644 /usr/share/jellyfin/web/index.html
 ```
+
 Note: This is a persistent change that will also be applied to Jellyfin updates.
 </details>
 
 #### Windows
+
 <details>
 <br />
 
@@ -142,6 +165,7 @@ Locate `index.html` in `C:\Program Files\Jellyfin\Server\jellyfin-web` and add o
 </details>
 
 #### NixOS
+
 <details>
 <br />
 
@@ -149,6 +173,7 @@ Please refer to the [official NixOS wiki](https://wiki.nixos.org/wiki/Jellyfin#I
 </details>
 
 #### Install from distro repositories
+
 <details>
 <br />
 
@@ -156,24 +181,27 @@ The jellyfin-server will execute as `jellyfin` user while the web files will be 
 </details>
 
 #### Official Android app
+
 <details>
 <br />
 
-The [Android TV client](https://github.com/jellyfin/jellyfin-android) currently requires using the default web player to display any button in any Jellyfin version. 
+The [Android TV client](https://github.com/jellyfin/jellyfin-android) currently requires using the default web player to display any button in any Jellyfin version.
 
 For Jellyfin 10.9 and older servers, this may require clearing app cache after installing the plugin or enabling the injected button. Alternatively, you may enable automatic skipping for the client or the entire server. External player support may vary and cannot be addressed through the plugin.
 </details>
 
 #### Official Android TV app
+
 <details>
 <br />
 
-The [Android TV client](https://github.com/jellyfin/jellyfin-androidtv/releases) supports the skip button for Jellyfin 10.10+. 
+The [Android TV client](https://github.com/jellyfin/jellyfin-androidtv/releases) supports the skip button for Jellyfin 10.10+.
 
 For Jellyfin 10.9 servers, you may either install [our modified client](https://github.com/intro-skipper/jellyfin-androidtv/releases) or enable automatic skipping for the client or the entire server.
 </details>
 
 #### Tizen TV
+
 <details>
 <br />
 
@@ -181,13 +209,13 @@ For Jellyfin 10.9 servers, you may either install [our modified client](https://
 
 *Note: The `-intros` version is no longer compatible with Intro Skipper for Jellyfin 10.10+*
 
-Install the latest `10.10.z` release from https://github.com/jeppevinkel/jellyfin-tizen-builds
+Install the latest `10.10.z` release from <https://github.com/jeppevinkel/jellyfin-tizen-builds>
 </details>
 </ul>
 
 #### Auto skip is not working
 
-As of Jellyfin 10.10, auto skip is a client setting. See [Jellyfin Skip Options](https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-Skip-Options). 
+As of Jellyfin 10.10, auto skip is a client setting. See [Jellyfin Skip Options](https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-Skip-Options).
 
 Server-side auto skip (and the 10.9 or below skip button) won't work if you can't see these buttons in the dashboard for your client. See [Issue 168](https://github.com/intro-skipper/intro-skipper/issues/168).
 
@@ -196,4 +224,3 @@ Server-side auto skip (and the 10.9 or below skip button) won't work if you can'
 Clients known to not support auto skipping include Kodi, Roku, and some third-party iOS clients. These clients may still support alternative skip methods.
 
 </details>
- 

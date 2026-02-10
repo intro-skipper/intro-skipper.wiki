@@ -11,4 +11,3 @@ Each pair of shows will display the current timestamps in the Introduction times
 A visual representation of how chromaprint determined the matching segments is provided by the Fingerprint Visualizer. Hovering over a section will show how closely it matched between the two selected episodes.
 
 You can remove any edits by using the Erase timestamps button, but the values determined by the plugin will be restored on the next scan. If you want to completely start over, select the option to Include cached fingerprint files before using the Erase timestamps button. This will remove the values saved during analysis and allow the episode or season to be scanned as though it were just added.
-

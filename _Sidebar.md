@@ -1,31 +1,58 @@
-# [Intro Skipper][home]
+﻿# [Intro Skipper][home]
+
+* ## [Movies and Segment Types][movies-segments]
 
 * ## [Installation][installation]
-    * ### [Install the plugin][install]
-    * ### [Verify the plugin][verify]
-    * ### [Custom FFMPEG (MacOS)][custom-ffmpeg]
+
+* ### [Install the plugin][install]
+
+* ### [Verify the plugin][verify]
+
+* ### [Custom FFMPEG (MacOS)][custom-ffmpeg]
 
 * ## [Jellyfin Skip Options][official]
 
 * ## [Plugin Settings][settings]
-    * ### [Analysis][settings-analysis]
-    * ### [Playback][settings-playback]
-    * ### [Advanced][settings-advanced]
+
+* ### [Analysis][settings-analysis]
+
+* ### [Playback][settings-playback]
+
+* ### [Advanced][settings-advanced]
+
+* ### [Performance][settings-performance]
+
+* ### [Anime][settings-anime]
+
+* ### [Chapter Detection Patterns][chapter-patterns]
+
+* ## [Scheduled Tasks][scheduled-tasks]
 
 * ## [Tips and Tricks][tips-tricks]
-    * ### [Clean up credits UI][tips-credit-ui]
-    * ### [Edit a timestamp][tips-editor]
+
+* ### [Clean up credits UI][tips-credit-ui]
+
+* ### [Edit a timestamp][tips-editor]
 
 * ## [Troubleshooting][troubleshooting]
-    * ### [No intros detected][zeroes]
-    * ### [SQLite Error][sqlite-error]
-    * ### [Install is missing][missing]
-    * ### [Task fails instantly][task-fail]
-    * ### [Settings not saved][settings-fail]
-    * ### [Two skips in JMP][doubles]
-    * ### [Button not visible][no-button]
+
+* ### [No intros detected][zeroes]
+
+* ### [SQLite Error][sqlite-error]
+
+* ### [Install is missing][missing]
+
+* ### [Task fails instantly][task-fail]
+
+* ### [Settings not saved][settings-fail]
+
+* ### [Two skips in JMP][doubles]
+
+* ### [Button not visible][no-button]
 
 [home]: https://github.com/intro-skipper/intro-skipper/wiki/Home
+
+[movies-segments]: https://github.com/intro-skipper/intro-skipper/wiki/Movies-and-Segment-Types
 
 [installation]: https://github.com/intro-skipper/intro-skipper/wiki/Installation
 [install]: https://github.com/intro-skipper/intro-skipper/wiki/Installation#step-1-install-the-plugin
@@ -38,6 +65,11 @@
 [settings-analysis]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Analysis
 [settings-playback]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Playback
 [settings-advanced]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Advanced
+[settings-performance]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Performance
+[settings-anime]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Anime
+[chapter-patterns]: https://github.com/intro-skipper/intro-skipper/wiki/Chapter-Detection-Patterns
+
+[scheduled-tasks]: https://github.com/intro-skipper/intro-skipper/wiki/Scheduled-Tasks
 
 [tips-tricks]: https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks
 [tips-credit-ui]: https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks#clean-up-credits-ui
