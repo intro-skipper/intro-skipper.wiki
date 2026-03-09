@@ -16,7 +16,7 @@ In Jellyfin, go to <http://localhost:8096/web/#/dashboard/plugins/repositories> 
 ## Step 2: Verify the plugin
 
 1. Go to Dashboard -> Scheduled Tasks -> Find the Intro Skipper section 
-    - Click the play button for the detection / analysis task
+    - Click the play button for the `Detect and Analyze` task
 2. OPTIONAL: Enable an automatic or button skipping setting
     - See [Jellyfin Skip Options](https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-Skip-Options)
 3. After a season has completed analyzing, play an episode(s)
