@@ -24,7 +24,7 @@ In Jellyfin, go to <http://localhost:8096/web/#/dashboard/plugins/repositories> 
 4. If you are sure a button was enabled, but it does not appear:
     1. Press CTRL (Win) / CMD (Mac) and F5 to reload cache
     2. Go to Dashboard -> Scheduled Tasks -> Find the Library section 
-        3. Click the play button for the `Media Segment Scan` task
+        - Click the play button for the `Media Segment Scan` task
 5. Confirm that timestamps were saved during analysis
     1. Open the Intro Skipper plugin settings
     2. Scroll to Edit Timestamps & Fingerprints
