@@ -15,17 +15,16 @@ In Jellyfin, go to <http://localhost:8096/web/#/dashboard/plugins/repositories> 
 
 ## Step 2: Verify the plugin
 
-1. Go to Dashboard -> Scheduled Tasks -> Click the play button for analysis (detection)
+1. Go to Dashboard -> Scheduled Tasks -> Find the Intro Skipper section 
+    - Click the play button for the detection / analysis task
 2. OPTIONAL: Enable an automatic or button skipping setting
     - See [Jellyfin Skip Options](https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-Skip-Options)
 3. After a season has completed analyzing, play an episode(s)
     1. Status is logged before analyzing each season / movie
 4. If you are sure a button was enabled, but it does not appear:
     1. Press CTRL (Win) / CMD (Mac) and F5 to reload cache
-    2. Open Dashboard and force a segment database refresh
-        1. Navigate to the `Scheduled Tasks`
-        2. Scroll down to the `Library` section
-        3. Run the `Media Segment Scan` task
+    2. Go to Dashboard -> Scheduled Tasks -> Find the Library section 
+        3. Click the play button for the `Media Segment Scan` task
 5. Confirm that timestamps were saved during analysis
     1. Open the Intro Skipper plugin settings
     2. Scroll to Edit Timestamps & Fingerprints
