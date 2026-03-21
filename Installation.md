@@ -11,7 +11,7 @@ In Jellyfin, go to <http://localhost:8096/web/#/dashboard/plugins/repositories> 
 *If the Jellyfin server is not on your network, replace `localhost` with the server URL*
 
 1. Install the Intro Skipper plugin from the list of a available plugins
-    - In 10.10, the plugin can be found in the `Intro-Skipper` section
+    - In 10.10, the plugin is located in the `Intro-Skipper` section
 2. Restart Jellyfin
 
 ## Step 2: Verify the plugin
