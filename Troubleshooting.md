@@ -1,11 +1,38 @@
 #### No intros detected or all timestamps 0
 
+- Check if you have timestamps that need to be converted to segments.
+- Open the Dashboard (under Administration)
+- Select Intro Skipper from the menu or open the plugin settings
+- Select the Timestamps tab and expand a few shows
+
+*If you had timestamps, but they are not being skipped, click this Details button*
+<details>
+<br />
+
+- Open the general tab of Intro Skipper settings
+- Enable "Regenerate All Media Segments on Next Run"
+- Click the save button in the bottom right
+- Open scheduled tasks in the dashboard menu (very bottom)
+- Find "Detect and Analyze Media Segments" under Intro Skipper
+- Click the play button on the far right of the box
+- Wait for the task to complete and try again
+</details>
+
+*If timestamps were missing or unusual / incorrect values, click this Details button*
+<details>
+<br />
+
 - If the videos contain chapters, try adjusting the regex under "Chapter Detection Options" for the chapter names
-- If most videos do not have chapters, enable "Prefer Chromaprint Analysis" under "Modify Analysis Parameters"
-- If only specific seasons (or shows) are missing chapters, scroll to the "Edit Timestamps & Fingerprints" section
+- If most videos do not have chapters, enable "Prefer Chromaprint Analysis" in the Analysis tab
+- If only specific seasons (or shows) are missing chapters, open the Timestamps tab
   - Select a show and season without chapters
-  - Select the "Chromaprint" option under "Introduction analysis"
-  - Click the "Apply to season" button to save
+  - Click the manage button in the top right
+  - Select the "Chromaprint" option under INTRO
+  - Click the "Save Analyzer Overrides" button to save
+  - Click the "Scan Season" button to apply the changes
+</details>
+
+---
 
 #### SQLite Error
 
@@ -17,6 +44,8 @@ The Plugin Database is broken. Restore it by following these steps:
 - Open IntroSkipper Settings and enable `Regenerate All Media Segments on Next Run`
 - Run the `Detect and Analyze Media Segments` task from Dashboard
 
+---
+
 #### Plugin not shown in Catalog
 
 Make sure to update to the newest minor version for your Jellyfin major version.
@@ -25,9 +54,13 @@ The first two numbers are the major version and the third number is the minor ve
 
 *Example: Jellyfin 10.9.11 is the newest Jellyfin 10.9*
 
+---
+
 #### Status NotSupported
 
 You have installed a plugin version that doesn't work with your Jellyfin version. For example, you can't use Jellyfin version `10.9` with Intro Skipper version `0.1.18.0`.
+
+---
 
 #### Scheduled tasks fail instantly
 
@@ -37,9 +70,13 @@ You have installed a plugin version that doesn't work with your Jellyfin version
   - Dashboard -> Playback -> FFmpeg path
 - Verify that Chromaprint is enabled in ffmpeg (`--enable-chromaprint`)
 
+---
+
 #### Issue with Tizen (but not browser)
 
 Try updating to a newer Tizen build using <https://github.com/jeppevinkel/jellyfin-tizen-builds>
+
+---
 
 ## Obsolete troubleshooting
 
