@@ -12,10 +12,10 @@
 - Open the general tab of Intro Skipper settings
 - Enable "Regenerate All Media Segments on Next Run"
 - Click the save button in the bottom right
-- Open scheduled tasks in the dashboard menu (very bottom)
+- Open Scheduled Tasks in the Dashboard menu (very bottom)
 - Find "Detect and Analyze Media Segments" under Intro Skipper
 - Click the play button on the far right of the box
-- Wait for the task to complete and try again
+- Wait for the task to complete before verifying the segments
 </details>
 
 *If timestamps were missing or unusual / incorrect values, click this Details button*
