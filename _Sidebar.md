@@ -36,7 +36,7 @@
 
 * ### [SQLite Error][sqlite-error]
 
-* ### [Install is missing][missing]
+* ### [Can't install plugin][missing]
 
 * ### [Task fails instantly][task-fail]
 
