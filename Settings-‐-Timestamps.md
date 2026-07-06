@@ -8,4 +8,4 @@ Click the **Manage** button (gear icon, top right) to open the season management
 - **Scan Season** — Run a targeted analysis on the selected season without scanning the entire library
 - **Erase Season Timestamps** — Remove all detected segments for the selected season
 
-For instructions on manually editing individual timestamps, see [Edit Timestamps & Fingerprints](https://github.com/intro-skipper/intro-skipper/wiki/Edit-Timestamps-&-Fingerprints).
+For instructions on manually editing individual timestamps, see [Segment Editor](https://github.com/intro-skipper/segment-editor).
