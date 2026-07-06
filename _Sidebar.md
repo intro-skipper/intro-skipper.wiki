@@ -18,7 +18,7 @@
 
 * ### [Playback][settings-playback]
 
-* ### [Advanced][settings-advanced]
+* ### [Advanced][settings-timestamps]
 
 * ### [Performance][settings-performance]
 
@@ -64,7 +64,7 @@
 [settings]: https://github.com/intro-skipper/intro-skipper/wiki/Settings
 [settings-analysis]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Analysis
 [settings-playback]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Playback
-[settings-advanced]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Advanced
+[settings-timestamps]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-‐-Timestamps
 [settings-performance]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Performance
 [settings-anime]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Anime
 [chapter-patterns]: https://github.com/intro-skipper/intro-skipper/wiki/Chapter-Detection-Patterns
