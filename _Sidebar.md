@@ -18,7 +18,7 @@
 
 * ### [Playback][settings-playback]
 
-* ### [Advanced][settings-timestamps]
+* ### [Timestamps][settings-timestamps]
 
 * ### [Performance][settings-performance]
 
