@@ -40,12 +40,6 @@
 
 * ### [Task fails instantly][task-fail]
 
-* ### [Settings not saved][settings-fail]
-
-* ### [Two skips in JMP][doubles]
-
-* ### [Button not visible][no-button]
-
 [home]: https://github.com/intro-skipper/intro-skipper/wiki/Home
 
 [movies-segments]: https://github.com/intro-skipper/intro-skipper/wiki/Movies-and-Segment-Types
@@ -74,6 +68,3 @@
 [sqlite-error]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#sqlite-error
 [missing]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#plugin-not-shown-in-catalog
 [task-fail]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#scheduled-tasks-fail-instantly
-[settings-fail]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#plugin-settings-not-saved
-[doubles]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#two-buttons-in-jellyfin-media-player
-[no-button]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#skip-button-is-not-visible
