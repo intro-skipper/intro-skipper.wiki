@@ -30,10 +30,6 @@
 
 * ## [Tips and Tricks][tips-tricks]
 
-* ### [Clean up credits UI][tips-credit-ui]
-
-* ### [Edit a timestamp][tips-editor]
-
 * ## [Troubleshooting][troubleshooting]
 
 * ### [No intros detected][zeroes]
@@ -72,8 +68,6 @@
 [scheduled-tasks]: https://github.com/intro-skipper/intro-skipper/wiki/Scheduled-Tasks
 
 [tips-tricks]: https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks
-[tips-credit-ui]: https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks#clean-up-credits-ui
-[tips-editor]: https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks#editing-individual-timestamps
 
 [troubleshooting]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting
 [zeroes]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#no-intros-detected-or-all-timestamps-0
