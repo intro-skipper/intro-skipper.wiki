@@ -1,9 +1,11 @@
-Selecting a show or movie will open a table of current timestamps separated by season
+The Timestamps section displays all currently detected segments, organized by library, show, season, and segment type.
 
-Click the Manage button with the gear icon in the top right to open the settings menu
+Selecting a show or movie opens a table of timestamps separated by season.
 
-You can set a specific analysis method for each segment type specific to the season
+Click the **Manage** button (gear icon, top right) to open the season management menu, where you can:
 
-Scan Season will run a targeted analysis on the selected season
+- Set a specific analysis method for each segment type in the season
+- **Scan Season** — Run a targeted analysis on the selected season without scanning the entire library
+- **Erase Season Timestamps** — Remove all detected segments for the selected season
 
-Erase Season Timestamps will remove the existing segments for the selected season
+For instructions on manually editing individual timestamps, see [Edit Timestamps & Fingerprints](https://github.com/intro-skipper/intro-skipper/wiki/Edit-Timestamps-&-Fingerprints).

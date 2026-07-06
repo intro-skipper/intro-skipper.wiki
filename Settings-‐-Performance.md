@@ -1,49 +1,32 @@
 # Performance Settings
 
-These settings control how the plugin utilizes system resources during analysis.
+These settings control how the plugin utilizes system resources during analysis and caching.
 
-## Analysis Parallelism
+## FFmpeg Process Settings
 
-**Maximum Parallelism** (Default: 2)
+- **Maximum Degree of Parallelism** (Default: 2)
+  - Maximum number of episodes that can be analyzed simultaneously.
+  - Higher values speed up analysis but use more CPU and memory.
+  - Recommended: 2–4 for most systems.
 
-- Controls how many episodes can be analyzed simultaneously
-- Lower values reduce CPU and memory usage but slow down analysis
-- Higher values increase resource usage and may impact server responsiveness
-- Recommended: 2-4 for most systems
+- **FFmpeg Process Priority** (Default: Below Normal)
+  - Sets the CPU scheduling priority of FFmpeg analysis processes relative to other work.
+  - Options: Idle, Below Normal, Normal, Above Normal, High, Highest
+  - Lower priority reduces the impact on server responsiveness during analysis.
 
-## Process Priority
+- **FFmpeg Process Threads** (Default: 0 / Auto)
+  - Number of CPU threads each FFmpeg process may use.
+  - 0 (default) lets FFmpeg determine the optimal thread count automatically.
+  - Set a specific value to cap CPU usage on lower-powered systems.
 
-**FFmpeg Process Priority** (Default: Below Normal)
+## Audio and Caching
 
-- Controls the CPU priority of FFmpeg processes
-- Options: Low, Below Normal, Normal, Above Normal, High
-- Lower priority helps prevent server performance degradation during analysis
+- **Probe Audio Duration for Credits** (Default: Disabled)
+  - Uses ffprobe to read the actual audio stream duration before credits fingerprinting.
+  - Helps when the container's reported runtime is inflated by subtitle or secondary video tracks, which can cause credits to be missed.
 
-## Process Threads
-
-**FFmpeg Process Threads** (Default: Auto)
-
-- Number of threads each FFmpeg instance will use
-- Leave at 0 (Auto) to let FFmpeg determine optimal thread count
-- Useful for limiting CPU usage on lower-powered systems
-
-## UI Settings
-
-**Skip Button Hide Delay** (Default: 8 seconds)
-
-- How long the skip button remains visible during playback before auto-hiding
-- Range: 0-30 seconds
-- Only applies when skip button is enabled
-
-**Enable Main Menu Entry** (Default: Enabled)
-
-- Shows a link to Intro Skipper in the Jellyfin main menu
-- Useful for quick access to the plugin dashboard and segment editor
-
-## Alternative Black Frame Analyzer
-
-**Use Alternative Black Frame Analyzer** (Default: Disabled)
-
-- Enables an alternative, more CPU-intensive black frame detection method
-- Can provide better detection accuracy in some cases but uses more resources
-- Useful if the default method produces poor results for your content
+- **Cache Compression Level** (Default: Optimal)
+  - Brotli compression level applied to stored audio fingerprint data.
+  - Options: No Compression, Fastest, Optimal, Smallest Size
+  - Higher compression reduces disk usage at the cost of more CPU time during writes.
+  - Changing this setting only affects newly written cache entries.

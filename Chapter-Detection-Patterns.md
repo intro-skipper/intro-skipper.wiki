@@ -4,7 +4,7 @@ Chapter detection uses regular expressions to identify segment types from chapte
 
 ## Introduction Chapter Pattern
 
-**Default Pattern:** `(^|\s)(Intro|Introduction|OP|Opening)(?!\sEnd)(\s|$)`
+**Default Pattern:** `(^|\s)(Intro|Introduction|OP|Opening)(?![\s:]+End)(\s|:|$)`
 
 Matches chapter names containing:
 
@@ -21,7 +21,7 @@ Examples that match:
 
 ## Credits/Ending Chapter Pattern
 
-**Default Pattern:** `(^|\s)(Credits?|ED|Ending|Outro)(?!\sEnd)(\s|$)`
+**Default Pattern:** `(^|\s)(Credits?|ED|Ending|Outro)(?![\s:]+End)(\s|:|$)`
 
 Matches chapter names containing:
 
@@ -63,21 +63,22 @@ Matches chapter names containing:
 
 ## Commercial Chapter Pattern
 
-**Default Pattern:** `(^|\s)(Ad(vert(isement)?)?|Commercial)(?!\sEnd)(\s|$)`
+**Default Pattern:** `(^|\s)(Ad(vert(isement)?)?|Commercial|Intermission)(?![\s:]+End)(\s|:|$)`
 
 Matches chapter names containing:
 
 - "Ad", "Advertisement", "Advert"
 - "Commercial"
+- "Intermission"
 
 ## Customizing Patterns
 
 To modify these patterns:
 
 1. Open the Intro Skipper plugin settings
-2. Navigate to **Analysis** section
-3. Find **Chapter Detection Options**
-4. Edit the regex patterns as needed
+2. Navigate to the **Chapters** tab
+3. Edit the regex patterns as needed
+4. Use the **Reset to default** button to restore a pattern to its original value
 5. Save your settings
 
 ### Pattern Syntax
@@ -95,7 +96,7 @@ These use standard regular expression (regex) syntax:
 
 The patterns include:
 
-- `(?!\sEnd)` = Negative lookahead to exclude chapters ending with " End" (prevents matching "Intro End Screen")
+- `(?![\s:]+End)` = Negative lookahead to exclude chapters ending with " End" or ": End" (prevents matching "Intro End Screen")
 - Case-insensitive matching
 
 ### Testing Changes

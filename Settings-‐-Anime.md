@@ -1,30 +1,33 @@
 # Anime Settings
 
-These settings provide special handling for anime series, which often have different intro/credit patterns than Western television.
+These settings provide special handling for anime series, which often follow different intro and credits conventions than other content.
 
-## Skip First Episode Intro
+## First Episode Handling
 
-**Skip First Episode Introduction** (Default: Disabled)
+- **Ignore Intros for First Episode of a Season** (Default: Disabled)
+  - Prevents the skip button from appearing on the first episode of each season, even when an intro segment is detected.
+  - The first episode is still analyzed; segment data is simply not returned to clients for that episode.
+  - Useful because many anime do not have an opening theme in the pilot episode.
 
-- When enabled, the plugin will not analyze introductions for the first episode of a season
-- Useful because many anime don't have an intro in the pilot episode
-- Can be enabled globally or configured per series in the Segment Editor
+- **Only Ignore First Episode of an Anime Season** (Default: Disabled)
+  - Restricts the above behavior to anime series only, leaving other series unaffected.
+  - Must be used together with "Ignore Intros for First Episode of a Season".
 
-## Skip First Episode (Anime Only)
+## Post-Credits Preview Generation
 
-**Skip First Episode (Anime Only)** (Default: Disabled)
+- **Set After-Credits Scene as Preview for Anime** (Default: Disabled)
+  - When a credits segment is detected but no preview segment exists, automatically creates a Preview segment covering the time from the end of credits to the end of the episode.
+  - Intended for anime episodes that include a post-credits stinger or scene shown after the ending theme.
 
-- When enabled, Skip First Episode behavior only applies to anime series
-- Requires the series to be tagged as "Anime" in Jellyfin
-- Allows you to exclude first episode intros only for anime while analyzing other series normally
+## Chapter Detection for Anime
 
-## Full Length Chapters
+Anime commonly uses Japanese shorthand in chapter names. The default chapter detection patterns already include:
 
-**Use Full Length Chapters** (Default: Disabled)
+- `OP` for Opening (matches as an introduction)
+- `ED` for Ending (matches as credits)
+- `PV` for Preview (matches as a preview)
 
-- When enabled, chapter detection uses full chapter duration instead of just determining detection
-- Can improve accuracy for anime with properly named chapters
-- Useful if your anime files have well-structured chapter markers
+These patterns can be customized in the [Chapter Detection Patterns](https://github.com/intro-skipper/intro-skipper/wiki/Chapter-Detection-Patterns) settings if your files use different naming conventions.
 
 ## How to Identify Anime
 
