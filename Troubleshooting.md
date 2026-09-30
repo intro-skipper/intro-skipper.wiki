@@ -1,263 +1,72 @@
-#### No intros detected or all timestamps 0
+# Troubleshooting
 
-- Check if you have timestamps that need to be converted to segments.
-- Open the Dashboard (under Administration)
-- Select Intro Skipper from the menu or open the plugin settings
-- Select the Timestamps tab and expand a few shows
+## No segments detected or segments are not being skipped
 
-*If you had timestamps, but they are not being skipped, click this Details button*
-<details>
-<br />
+- Open **Intro Skipper -> Timestamps** and select the affected library, show, season, or movie.
+- Confirm that the segment type is enabled in **Settings -> General** and that the item is not disabled in the Timestamps view.
+- If the media was added or changed recently, run **Detect and Analyze Media Segments** or use **Scan Season**, **Scan Series**, or **Scan Movie** from **Timestamps -> Manage**.
+- If the segment exists in Timestamps but playback does not skip it, confirm that the client supports Jellyfin MediaSegments and that the user's Jellyfin playback preference allows a button or automatic skipping.
 
-- Open the general tab of Intro Skipper settings
-- Enable "Regenerate All Media Segments on Next Run"
-- Click the save button in the bottom right
-- Open Scheduled Tasks in the Dashboard menu (very bottom)
-- Find "Detect and Analyze Media Segments" under Intro Skipper
-- Click the play button on the far right of the box
-- Wait for the task to complete before verifying the segments
-</details>
+If detections are missing or have unexpected boundaries:
 
-*If timestamps were missing or unusual / incorrect values, click this Details button*
-<details>
-<br />
+- Use **Chapters** when files contain useful named chapters.
+- Enable **Prefer Chromaprint Analysis** for recurring audio when chapters are missing or unreliable.
+- For a single season, choose a per-season analyzer action in **Timestamps -> Manage**, save it, and run the targeted scan.
+- Adjust duration limits and boundary-refinement settings, then scan the affected selection again.
 
-- If the videos contain chapters, try adjusting the regex under "Chapter Detection Options" for the chapter names
-- If most videos do not have chapters, enable "Prefer Chromaprint Analysis" in the Analysis tab
-- If only specific seasons (or shows) are missing chapters, open the Timestamps tab
-  - Select a show and season without chapters
-  - Click the manage button in the top right
-  - Select the "Chromaprint" option under INTRO
-  - Click the "Save Analyzer Overrides" button to save
-  - Click the "Scan Season" button to apply the changes
-</details>
+## SQLite or database errors
 
----
+The plugin has a built-in recovery path:
 
-#### SQLite Error
+1. Open **Intro Skipper -> Tools** and choose **Rebuild Local Database**.
+2. Confirm the operation and restart Jellyfin fully when prompted.
+3. The current database is backed up when possible. Imported legacy data is read-only; the legacy file is not modified.
+4. After restart, review **Timestamps** and run the analysis task or a targeted scan for any items that need rebuilding.
 
-The Plugin Database is broken. Restore it by following these steps:
+If the database cannot be backed up, the tool presents a second confirmation before discarding it and starting empty. Use that only when losing stored segment and analysis state is acceptable.
 
-- Stop Jellyfin
-- Go to `config\data\introskipper` in your Jellyfin data folder and delete `introskipper.db`
-- Restart Jellyfin
-- Open IntroSkipper Settings and enable `Regenerate All Media Segments on Next Run`
-- Run the `Detect and Analyze Media Segments` task from Dashboard
+## Plugin not shown in Catalog
 
----
+Confirm that the server is running Jellyfin 12.0.0 or newer and that the repository URL is exactly:
 
-#### Plugin not shown in Catalog
+`https://intro-skipper.org/manifest.json`
 
-Make sure to update to the newest minor version for your Jellyfin major version.
+The manifest is selected by Jellyfin version. Refresh the plugin page without cache after adding the repository.
 
-The first two numbers are the major version and the third number is the minor version
+## Status NotSupported
 
-*Example: Jellyfin 10.9.11 is the newest Jellyfin 10.9*
+You have installed a plugin version that does not support your Jellyfin major version. Intro Skipper 12.x requires Jellyfin 12.0.0 or newer; use the plugin release matching the server major version.
 
----
+## Scheduled tasks fail instantly
 
-#### Status NotSupported
+- Verify that Intro Skipper can detect FFmpeg with Chromaprint:
+  - **Dashboard -> Plugins -> Intro Skipper -> Information -> Intro Skipper Support Log**
+- Verify that FFmpeg is installed and detected by Jellyfin:
+  - **Dashboard -> Playback -> FFmpeg path**
+- Verify that the installed Jellyfin FFmpeg is version `7.1.3-1` or newer and includes `--enable-chromaprint`.
+- If a scan hangs on a difficult file, check **FFmpeg Scan Timeout** and review the support log.
+- Enable plugin debug logging when you need more detail: [How to enable plugin debug logs](https://github.com/intro-skipper/intro-skipper/blob/12.0/docs/debug_logs.md).
 
-You have installed a plugin version that doesn't work with your Jellyfin version. For example, you can't use Jellyfin version `10.9` with Intro Skipper version `0.1.18.0`.
+## Skip button is missing
 
----
+Jellyfin 12 clients consume native MediaSegments; Intro Skipper does not patch the Jellyfin web interface. Confirm the following:
 
-#### Scheduled tasks fail instantly
+- The analysis task or a targeted scan completed successfully.
+- The affected segment appears in **Intro Skipper -> Timestamps**.
+- The client supports Jellyfin MediaSegments and its playback skip preference is enabled.
+- The browser or client cache has been refreshed after changing client settings.
 
-- Verify that Intro Skipper can detect ffmpeg with Chromaprint
-  - Dashboard -> Plugins -> Intro Skipper -> Support Bundle Info
-- Verify that ffmpeg is installed and detected by jellyfin
-  - Dashboard -> Playback -> FFmpeg path
-- Verify that Chromaprint is enabled in ffmpeg (`--enable-chromaprint`)
+The File Transformation plugin is optional. It is needed only for web-interface enhancements such as the configurable skip-button hide delay.
 
----
+## Auto-skip is not working
 
-#### Issue with Tizen (but not browser)
+Client playback preferences take precedence over the plugin's server-side auto-skip settings. Check both:
 
-Try updating to a newer Tizen build using <https://github.com/jeppevinkel/jellyfin-tizen-builds>
+1. **Intro Skipper -> General -> Auto-skip intros / Auto-skip credits-outros**.
+2. The user's Jellyfin playback settings for skip behavior.
 
----
+If the user has explicitly selected a Jellyfin preference, that preference is retained.
 
-## Obsolete troubleshooting
+## Tizen or other client-specific issues
 
-<details>
-<summary>Incompatible with current Jellyfin versions</summary>
-
-#### Two buttons in Jellyfin Media Player
-
-Update to the lastest version of Jellyfin Media Player.
-
-#### Skip button is not visible
-
-- Verify you have successfully completed the scheduled task at least once
-- Clear your browser or client cache and reload the Jellyfin server webpage
-- Try the steps listed in the [verification](https://github.com/intro-skipper/intro-skipper/wiki/Installation#step-2-verify-the-plugin) section of the main install guide
-
-<ul>
-
-#### Official Jellyfin Docker
-
-<details>
-<br />
-
-The container is being run as a non-root user while having been built as a root user, causing the web files to be owned by root. To solve this, you can remove any lines like `User: 1000:1000`, etc. from the Jellyfin Docker Compose file.
-</details>
-
-#### LinuxServer Docker Container
-
-<details>
-<br />
-
-Set an environment variable `DOCKER_MODS=ghcr.io/intro-skipper/intro-skipper-docker-mod` to ensure the permissions are set correctly for the skip button:
-
-```yaml
-    services:
-      jellyfin:
-        image: lscr.io/linuxserver/jellyfin:latest
-        container_name: jellyfin
-        environment:
-          - PUID=1000
-          - PGID=1000
-          - TZ=Etc/UTC
-          - DOCKER_MODS=ghcr.io/intro-skipper/intro-skipper-docker-mod
-```
-
-</details>
-
-#### Unraid
-
-<details>
-<br />
-
-Run the following command, replacing <container_name> with the name of your container, and then restart the container:
-
-```sh
-sudo docker exec -d <container_name> chmod 666 /usr/share/jellyfin/web/index.html
-```
-
-</details>
-
-#### Proxmox
-
-<details>
-<br />
-
-Run the following command and then restart the container:
-
-```sh
-chown jellyfin /usr/share/jellyfin/web/index.html
-```
-
-</details>
-
-#### Hotio Docker Container
-
-<details>
-<br />
-
-Temporary Fix (After Each Update):
-
-Run the following command, replacing <container_name> with the name of your container, and then restart the container:
-
-```sh
-docker exec -d <container_name> chown hotio /usr/share/jellyfin/web/index.html
-```
-
-Once completed, restart the container.
-
-Permanent Fix (Using Docker Compose):
-
-Open your docker-compose.yml file.
-Under the section for your Jellyfin container, add the following line:
-
-```sh
-command: chown hotio /usr/share/jellyfin/web/index.html
-```
-
-Save your changes and restart the container.
-
-See the [Hotio Docker Container Issue](https://github.com/intro-skipper/intro-skipper/issues/198#issuecomment-2169737803) for more details.
-</details>
-
-#### Ubuntu/Debian
-
-<details>
-<br />
-
-Run the following command to fix the permissions on `index.html`:
-
-```sh
-sudo dpkg-statoverride --update --add jellyfin root 0644 /usr/share/jellyfin/web/index.html
-```
-
-Note: This is a persistent change that will also be applied to Jellyfin updates.
-</details>
-
-#### Windows
-
-<details>
-<br />
-
-Locate `index.html` in `C:\Program Files\Jellyfin\Server\jellyfin-web` and add or modify your user in the folder permissions to have Full Control. After making this change, restart Jellyfin.
-</details>
-
-#### NixOS
-
-<details>
-<br />
-
-Please refer to the [official NixOS wiki](https://wiki.nixos.org/wiki/Jellyfin#Intro_Skipper_plugin)
-</details>
-
-#### Install from distro repositories
-
-<details>
-<br />
-
-The jellyfin-server will execute as `jellyfin` user while the web files will be owned by `root`, `www-data`, etc. This can <i>likely</i> be fixed by adding the `jellyfin` user (or whichever user executes the jellyfin server) to the same group that owns the jellyfin-web folders. **You should only do this if they are owned by a group other than root**.
-</details>
-
-#### Official Android app
-
-<details>
-<br />
-
-The [Android TV client](https://github.com/jellyfin/jellyfin-android) currently requires using the default web player to display any button in any Jellyfin version.
-
-For Jellyfin 10.9 and older servers, this may require clearing app cache after installing the plugin or enabling the injected button. Alternatively, you may enable automatic skipping for the client or the entire server. External player support may vary and cannot be addressed through the plugin.
-</details>
-
-#### Official Android TV app
-
-<details>
-<br />
-
-The [Android TV client](https://github.com/jellyfin/jellyfin-androidtv/releases) supports the skip button for Jellyfin 10.10+.
-
-For Jellyfin 10.9 servers, you may either install [our modified client](https://github.com/intro-skipper/jellyfin-androidtv/releases) or enable automatic skipping for the client or the entire server.
-</details>
-
-#### Tizen TV
-
-<details>
-<br />
-
-**Requires a TV released in 2019 or later.**
-
-*Note: The `-intros` version is no longer compatible with Intro Skipper for Jellyfin 10.10+*
-
-Install the latest `10.10.z` release from <https://github.com/jeppevinkel/jellyfin-tizen-builds>
-</details>
-</ul>
-
-#### Auto skip is not working
-
-As of Jellyfin 10.10, auto skip is a client setting. See [Jellyfin Skip Options](https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-Skip-Options).
-
-Server-side auto skip (and the 10.9 or below skip button) won't work if you can't see these buttons in the dashboard for your client. See [Issue 168](https://github.com/intro-skipper/intro-skipper/issues/168).
-
-![Player Bar](https://github.com/user-attachments/assets/9ad5d2c4-38cb-425b-a5b2-5d0e4148629b)
-
-Clients known to not support auto skipping include Kodi, Roku, and some third-party iOS clients. These clients may still support alternative skip methods.
-
-</details>
+Client support for Jellyfin MediaSegments varies. First verify the segment in the Timestamps dashboard, then check the client project's current release notes or issue tracker. A client that does not expose a native skip button may still be able to play the media normally; this is a client limitation rather than an analysis failure.

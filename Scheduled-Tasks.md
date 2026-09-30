@@ -12,7 +12,7 @@ This is the main analysis task that scans your library and detects intro, credit
 
 - Analyzes all episodes and movies in your Jellyfin library
 - Detects intro sequences, credits, previews, recaps, and commercials
-- Updates Media Segments in Jellyfin's database
+- Updates Jellyfin's native MediaSegments mirror for items whose stored result changed
 - Respects your plugin settings for analysis methods and parameters
 
 ### When to Run
@@ -33,19 +33,19 @@ This is the main analysis task that scans your library and detects intro, credit
 
 ### First Run
 
-The first analysis will take significantly longer as fingerprints must be generated. Subsequent runs are faster due to caching.
+The first analysis can take longer because detection caches and analysis records must be created. Subsequent scans reuse valid cache entries and skip items whose file version and configuration still match. Newly added or changed items are queued automatically when **Automatically Analyze New Media** is enabled.
 
 ## Clean Cache Task
 
-**Task Name:** "Clean Fingerprint Cache"
+**Task Name:** "Clean Intro Skipper Cache"
 
-Removes old fingerprint files and maintains the fingerprint cache.
+Removes unused detection-cache data and maintains the local cache.
 
 ### What It Does
 
-- Removes fingerprints for media that no longer exists
-- Cleans up orphaned cache files
-- Optimizes cache directory
+- Removes cache data for media that no longer exists or is no longer referenced
+- Cleans up unused cache rows and files
+- Does not remove active stored segments
 
 ### When to Run
 
@@ -67,7 +67,7 @@ To schedule tasks in Jellyfin:
 2. Select **Scheduled Tasks**
 3. Find the Intro Skipper task:
    - "Detect and Analyze Media Segments"
-   - "Clean Fingerprint Cache"
+   - "Clean Intro Skipper Cache"
 4. Click on the task
 5. Configure:
    - **Interval Type:** How often to run (minutes, hourly, daily, etc.)
@@ -112,10 +112,11 @@ To run a task immediately:
 Scheduled task behavior is controlled by:
 
 - **AutoDetectIntros** - Automatically include newly added media
-- **UpdateMediaSegments** - Update or recreate Media Segments
-- **RebuildMediaSegments** - Force regenerate all segments on next run
-- **MaxParallelism** - How many episodes to analyze simultaneously
-- **ProcessPriority** - CPU priority of analysis processes
-- **CacheFingerprints** - Cache fingerprints for faster re-analysis
+- **Update Missing Segments During Scan** - Allow library scans to queue uncached, changed, or previously skipped items
+- **Maximum degree of parallelism** - How many items can be analyzed at once
+- **FFmpeg Priority / Threads / Scan timeout** - Control process scheduling, concurrency, and hung-scan limits
+- **Cache Compression Level** - Trade cache size against CPU time for newly written cache data
 
-See [Advanced Settings](https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Advanced) for more details.
+Manual season, series, and movie scans are available from **Intro Skipper -> Timestamps -> Manage**. They are targeted operations and do not require running a full-library pass.
+
+See [Performance Settings](https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Performance) for more details.

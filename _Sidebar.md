@@ -18,17 +18,15 @@
 
 * ### [Analysis][settings-analysis]
 
-* ### [Playback][settings-playback]
+* ### [Detection][settings-playback]
 
-* ### [Black Frame Detection][settings-blackframe]
+* ### [Black Frame][settings-blackframe]
 
-* ### [Performance][settings-performance]
+* ### [FFmpeg][settings-performance]
 
 * ### [Timestamps][settings-timestamps]
 
-* ### [Anime][settings-anime]
-
-* ### [Chapter Detection Patterns][chapter-patterns]
+* ### [Chapters][chapter-patterns]
 
 * ## [Scheduled Tasks][scheduled-tasks]
 

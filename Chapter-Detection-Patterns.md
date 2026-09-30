@@ -38,7 +38,7 @@ Examples that match:
 
 ## Preview Chapter Pattern
 
-**Default Pattern:** `(^|\s)(Preview|PV|Sneak\s?Peek|Coming\s?(Up|Soon)|Next\s+(time|on|episode)|Extra|Teaser|Trailer)(?!\sEnd)(\s|:|$)`
+**Default Pattern:** `(^|\s)(Preview|PV|Sneak\s?Peek|Coming\s?(Up|Soon)|Next\s+(time|on|episode)|Extra|Teaser|Trailer)(?![\s:]+End)(\s|:|$)`
 
 Matches chapter names containing:
 
@@ -50,7 +50,7 @@ Matches chapter names containing:
 
 ## Recap Chapter Pattern
 
-**Default Pattern:** `(^|\s)(Re?cap|Sum{1,2}ary|Prev(ious(ly)?)?|(Last|Earlier)(\s\w+)?|Catch[ -]up)(?!\sEnd)(\s|:|$)`
+**Default Pattern:** `(^|\s)(Re?cap|Sum{1,2}ary|Prev(ious(ly)?)?|(Last|Earlier)(\s\w+)?|Catch[ -]up)(?![\s:]+End)(\s|:|$)`
 
 Matches chapter names containing:
 
@@ -79,7 +79,7 @@ To modify these patterns:
 2. Navigate to the **Chapters** tab
 3. Edit the regex patterns as needed
 4. Use the **Reset to default** button to restore a pattern to its original value
-5. Save your settings
+5. Save your settings. A chapter match is used during the next analysis of the affected item.
 
 ### Pattern Syntax
 
@@ -99,18 +99,20 @@ The patterns include:
 - `(?![\s:]+End)` = Negative lookahead to exclude chapters ending with " End" or ": End" (prevents matching "Intro End Screen")
 - Case-insensitive matching
 
+The plugin can also recognize known SponsorBlock chapter labels when **Enable SponsorBlock chapter detection** is enabled.
+
 ### Testing Changes
 
 After modifying patterns:
 
-1. Clear the fingerprint cache to force re-analysis
-2. Re-run analysis on a test episode
-3. Verify results in the Segment Editor
+1. Run **Erase** for the affected season or item from **Timestamps -> Manage** if you need to discard old results and cached data.
+2. Re-run analysis on a test episode or season.
+3. Verify results in **Timestamps**.
 
 ## Tips for Better Detection
 
 - Keep patterns simple and specific to your media library
 - Test patterns with sample episodes first
 - Consider your chapter naming conventions
-- Use the Segment Editor to manually verify detections
+- Use the **Timestamps** tab to manually verify detections
 - Document any custom patterns you create for future reference

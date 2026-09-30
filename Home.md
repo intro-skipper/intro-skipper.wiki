@@ -3,23 +3,23 @@
         <img alt="Plugin Banner" src="https://github.com/user-attachments/assets/49f29d61-179a-41d7-93da-7b8f00021fe2" />
     </p>
     <p>
-        Analyzes the audio of television episodes to detect and skip over intros.
+        Analyzes the audio and video of television episodes and movies to detect skippable segments.
     </p>
 </div>
 
 ## System requirements
 
-* Jellyfin 10.11.6 (or newer)
-* Jellyfin's [fork](https://github.com/jellyfin/jellyfin-ffmpeg) of `ffmpeg` must be installed, version `7.1.1-7` or newer
-  * `jellyfin/jellyfin` 10.11.z container: preinstalled
-  * `linuxserver/jellyfin` 10.11.z container: preinstalled
+* Jellyfin 12.0.0 (or newer)
+* Jellyfin's [fork](https://github.com/jellyfin/jellyfin-ffmpeg) of `ffmpeg`, version `7.1.3-1` or newer
+  * `jellyfin/jellyfin` 12.z containers: preinstalled
+  * `linuxserver/jellyfin` 12.z containers: preinstalled
   * Debian Linux based native installs: provided by the `jellyfin-ffmpeg7` package
   * MacOS native installs: [build ffmpeg with chromaprint support](https://github.com/intro-skipper/intro-skipper/wiki/Custom-FFMPEG-(MacOS))
   * Gentoo Linux native installs: enable `xarblu-overlay` and install `media-video/jellyfin-ffmpeg`
 
 ## Optional: File Transformation plugin
 
-Some web UI features (for example, adjusting the skip-button timeout) require the File Transformation plugin. If it's not installed, Intro Skipper will still work, but those enhancements won't be applied.
+Intro Skipper works without the File Transformation plugin. Install it only if you want web-interface enhancements such as the configurable skip-button hide delay.
 
 Plugin repo: <https://github.com/IAmParadox27/jellyfin-plugin-file-transformation>
 
@@ -28,9 +28,17 @@ Plugin repo: <https://github.com/IAmParadox27/jellyfin-plugin-file-transformatio
 * Add this repository to your Jellyfin server: `https://www.iamparadox.dev/jellyfin/plugins/manifest.json`
 * Find "File Transformation" in the Catalog and install it
 
+Jellyfin 12 clients use the native MediaSegments API. Intro Skipper does not replace Jellyfin's web interface.
+
+## How the current plugin works
+
+Intro Skipper analyzes episodes and movies and publishes the resulting segments through Jellyfin's native **MediaSegments** provider. The plugin database is the source of truth; Jellyfin's MediaSegments table is a synchronized mirror.
+
+Multiple segments of the same type are supported. Automatic detections and user edits are kept separately. Deleting an automatic segment suppresses it so the same overlapping result is not immediately re-added by a later scan; it can be restored from the dashboard.
+
 ## Limitations
 
-* SyncPlay is not (yet) compatible with any method of skipping due to the nature of how the clients are synced.
+* SyncPlay behavior is controlled by the client and Jellyfin; it is not a reliable way to synchronize skipping between participants.
 
 ## Detection parameters
 
@@ -59,10 +67,11 @@ The plugin can detect multiple types of segments in media files:
 
 ### Movies
 
-* Can be detected if they are less than 15 minutes long
-* Have separate settings for credit detection (up to 15 minutes by default)
+* Movies are analyzed as individual items, including chapter and black-frame analysis.
+* Movie credits use a separate maximum analysis window of 900 seconds (15 minutes) by default.
+* Chromaprint is most useful when multiple items share the same audio; chapter and visual analysis do not require duplicate movies.
 
-**Note:** These parameters can be configured in the plugin settings under `Modify Segment Parameters`
+**Note:** These parameters can be configured in the plugin settings under **Analysis**.
 
 See [Movies and Segment Types](https://github.com/intro-skipper/intro-skipper/wiki/Movies-and-Segment-Types) for detailed information about each segment type and movie detection.
 
@@ -70,7 +79,7 @@ See [Movies and Segment Types](https://github.com/intro-skipper/intro-skipper/wi
 
 ### Chapter
 
-Detection is done using chapter markers placed in the file by the encoder. In many cases, these chapters are named and allow using the predefined start and end points in place of processing the video. This is the fastest method, but relies on files to contain meaningful chapter names.
+Detection uses chapter markers placed in the file by the encoder. Named chapters can provide start and end points without decoding the whole video. This is the fastest method, but it relies on meaningful chapter names. SponsorBlock labels can also be enabled in addition to the configured regular expressions.
 
 ### Chromaprint
 
@@ -80,22 +89,34 @@ A more detailed explanation can be found at <https://oxygene.sk/2011/01/how-does
 
 ### Black frame
 
-The blackframe filter in FFmpeg is a video filter that detects black (or nearly black) frames within a video stream. This filter itself doesn't directly relate to decoding, whether hardware or software. but rather to the analysis of video frames for a specific characteristic (in this case, black frames). All the processing is always done by the CPU.
+The credits analyzer scans keyframes for black-frame evidence and visual statistics. It can detect rolling credits on black and, when enabled, credits rendered on a near-uniform low-saturation card. Boundary refinement can probe between keyframes for a more precise start.
 
 ### Silence
 
-Silence detection is exactly as it sounds. It detects an extended period of complete (or near complete) silence. This means there is no dialog or music.
+Silence detection adjusts an already detected boundary to a nearby quiet point. It is a boundary-refinement option, not a standalone segment detector.
 
-## Analysis
+## Analysis and re-analysis
 
-The methods explained above are what are used in analysis, but the analysis itself is a bit more complex. One of the frequent questions is why it seems like the plugin completes *too fast* when analysis is run manually. This is actually because some of the information that needs to be collected is already there.
+The methods explained above are combined according to the selected mode and per-season analyzer action. Chromaprint creates fingerprints from the audio of each item and compares them to find repeated spans. Those spans become stored start and end boundaries; the dashboard keeps the historical name **Timestamps** for this view.
 
-Chromaprint is the slowest analysis method, but also has the most room for subsequent (future) optimization. The actual process is to create  markers, called fingerprints, from the audio of each episode. These fingerprints are then compared to determine a span of audio that is repeated across multiple files. This span of audio is recorded as start and end points that are called the timestamps.
+The plugin keeps two kinds of reusable state:
 
-When you change settings, the timestamps and how they are determined are what changes. As long as the media file itself remains the same, fingerprints from past analysis are still valid. This means that even if you change how a timestamp is identified, you skip chromaprint and save all of that time.
+* An analysis record for each item and segment type, including the configuration hash and the media-file version.
+* Detection caches such as Chromaprint fingerprints and keyframe scans.
 
-The process of analysis becoming Media Segments runs in a single direction. Since timestamps are the result of analysis, editing timestamps will only replace the existing results with your own values. These values will not improve analysis, but will not be recreated unless the cache is cleared for the edited items (or no cache exists, such as recaps and previews). These values are then used to generate Media Segments.
+When you change a setting, the stored boundaries may change, but valid detection caches can usually be reused. For example, changing a boundary adjustment or duration setting does not automatically require Chromaprint to decode the same media again. The affected analysis record is reopened on the next scan, and the analyzer applies the new settings to the reusable evidence. A changed media file, a setting that changes the evidence itself, or an explicit erase with **Include cached fingerprints** requires more work.
 
-Media Segments are essentially identical to timestamps, but stored in a different database. Media Segments are overwritten by timestamps, so a routine scan could overwrite any changes performed directly to Media Segments. This means that the item needs to be excluded from scans or the timestamp should be edited.
+A manual scan can therefore finish quickly: it may be checking current analysis records and cached evidence rather than starting every detector from zero. Use **Scan Season**, **Scan Series**, **Scan Movie**, or the scheduled analysis task to apply changed settings. Existing results remain in place until that scan replaces or removes them.
 
-The processing time to convert a timestamp into a segment is just the time it takes for the server to retrieve the data from the plugin and record it locally. Editing timestamps instead of segments will have no significant performance impact.
+### Stored segments and Jellyfin MediaSegments
+
+In older releases, “timestamps” described the plugin's analysis output and MediaSegments were treated as a later conversion step. In the current Jellyfin 12 plugin, the plugin database stores the segment records directly and is the source of truth. Jellyfin's native MediaSegments rows are a synchronized mirror used by playback clients.
+
+This distinction matters when editing:
+
+* Use **Intro Skipper -> Timestamps** to add or move a user segment, delete an automatic segment, restore a suppressed segment, or disable automatic output for an individual item.
+* User edits are durable. Deleting an automatic segment creates a suppression so a later analysis does not immediately recreate the same overlapping result.
+* A direct edit to Jellyfin's mirrored MediaSegments data is not the durable place to customize a result. A later plugin projection can reconcile the mirror with the plugin database. Make the edit in Intro Skipper's Timestamps view instead.
+* A scan or maintenance operation that changes an item's servable segments queues a mirror update. If Jellyfin is unavailable or MediaSegments updates are disabled, the plugin keeps the committed change and retries or leaves the projection pending according to that setting.
+
+The Manage panel can select analyzer actions and analysis-window overrides for a season or movie, queue a targeted scan, or erase stored results and optionally cached detection data.

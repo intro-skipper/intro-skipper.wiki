@@ -1,4 +1,4 @@
-# Performance Settings
+# FFmpeg Settings
 
 These settings control how the plugin utilizes system resources during analysis and caching.
 
@@ -19,6 +19,10 @@ These settings control how the plugin utilizes system resources during analysis 
   - 0 (default) lets FFmpeg determine the optimal thread count automatically.
   - Set a specific value to cap CPU usage on lower-powered systems.
 
+- **FFmpeg Scan Timeout (seconds)** (Default: 300)
+  - Stops a fingerprint or detection scan that exceeds this limit.
+  - Increase it for high-bitrate media or slow storage. Set it to 0 to disable the limit.
+
 ## Audio and Caching
 
 - **Probe Audio Duration for Credits** (Default: Disabled)
@@ -30,3 +34,5 @@ These settings control how the plugin utilizes system resources during analysis 
   - Options: No Compression, Fastest, Optimal, Smallest Size
   - Higher compression reduces disk usage at the cost of more CPU time during writes.
   - Changing this setting only affects newly written cache entries.
+
+The support log is available under **Information** in the plugin dashboard and includes the detected FFmpeg path, version checks, scan state, warnings, and storage usage.

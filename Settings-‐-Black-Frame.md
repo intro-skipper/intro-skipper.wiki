@@ -1,6 +1,6 @@
-# Black Frame Detection Settings
+# Black Frame Settings
 
-Black frame detection finds sequences of very dark frames to identify credits and recap boundaries. It is used as a complement to or fallback for audio fingerprint and chapter-based analysis.
+Black-frame analysis finds sequences of very dark frames to identify credits and recap boundaries. The current credits analyzer can combine black-frame evidence with keyframe visuals and audio candidates. It is CPU work and is separate from hardware video decoding.
 
 ## Recap Detection
 
@@ -9,13 +9,14 @@ Black frame detection finds sequences of very dark frames to identify credits an
 
 ## Credits Detection
 
-- **Use Alternative Black Frame Analyzer** (Default: Disabled)
-  - Enables an alternative approach to black frame credits detection.
-  - When **enabled**, the following additional options are available:
-    - **Refine Credits Boundary** (Default: Enabled) — Uses frame-level analysis to find the exact frame where credits begin, rather than relying on keyframe-only accuracy. Disable for faster analysis.
-    - **Detect Non-Black Credits** (Default: Enabled) — Also detects credits displayed on a near-uniform, low-saturation card (black, white, grey, or muted color). Vivid or highly saturated backgrounds are not flagged.
-  - When **disabled**, the following option is available instead:
-    - **Use Chapter Markers for Credits Detection** (Default: Enabled) — Combines black frame detection with chapter markers to reduce false positives.
+- **Refine credits boundary** (Default: Enabled)
+  - Probes between keyframes to move the credits start to the first matching frame. Disable for faster, keyframe-only boundaries.
+
+- **Detect non-black credits** (Default: Enabled)
+  - Adds credits shown on a near-uniform, low-saturation black, white, grey, or muted-colour card to the credits candidates. Vivid, highly saturated backgrounds are not covered.
+
+- **Use chapter markers for credits detection** (Default: Enabled)
+  - Uses chapter markers as evidence when locating credits with black-frame analysis. A recognized credits chapter is authoritative by default; enable **Enhance chapter credits** to combine it with the other credits candidates.
 
 ## Black Frame Thresholds
 

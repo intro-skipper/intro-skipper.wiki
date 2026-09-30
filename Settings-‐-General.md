@@ -46,6 +46,12 @@ Select which types of segments the plugin will detect during analysis:
   - Includes specials and extras (Season 0) in analysis.
   - Note: shows that have both a specials and extras folder identify extras as Season 0, regardless of this setting.
 
+- **Auto-skip intros / Auto-skip credits-outros** (Default: Disabled)
+  - Requests server-side automatic skipping for users who have not explicitly chosen a Jellyfin preference. An explicit user preference takes precedence.
+
+- **Hide skip button before segment end** (Default: 0 seconds)
+  - Hides the skip button this many seconds before the segment ends. The regular skip-button hide delay still applies.
+
 - **Use File Transformation Plugin** (Default: Disabled)
   - Enables integration with the [File Transformation Plugin](https://github.com/IAmParadox27/jellyfin-plugin-file-transformation) to patch skip button styles into the Jellyfin web interface.
   - Requires the File Transformation Plugin to be installed separately.
@@ -57,3 +63,7 @@ Select which types of segments the plugin will detect during analysis:
 - **Show Intro Skipper in Main Menu** (Default: Enabled)
   - Adds a link to the Intro Skipper dashboard in the Jellyfin main navigation menu.
   - Save and refresh the client to apply changes.
+
+## Per-item visibility
+
+An item can be disabled from **Timestamps** without deleting its analysis. Automatic segments for that item are withheld from Jellyfin, while user-provided segments remain available. Re-enable the item to restore its automatic segments without re-analysis.

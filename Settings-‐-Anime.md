@@ -1,6 +1,6 @@
 # Anime Settings
 
-These settings provide special handling for anime series, which often follow different intro and credits conventions than other content.
+These settings are found under the **Detection** tab. They provide special handling for anime series, which often follow different intro and credits conventions than other content.
 
 ## First Episode Handling
 
@@ -16,8 +16,9 @@ These settings provide special handling for anime series, which often follow dif
 ## Post-Credits Preview Generation
 
 - **Set After-Credits Scene as Preview for Anime** (Default: Disabled)
-  - When a credits segment is detected but no preview segment exists, automatically creates a Preview segment covering the time from the end of credits to the end of the episode.
+  - When credits are detected but no preview segment exists, creates a Preview segment from the end of the first credits run to the next credits block or the end of the episode, provided the resulting range meets the minimum preview duration.
   - Intended for anime episodes that include a post-credits stinger or scene shown after the ending theme.
+  - The same option can be overridden per show or season from **Timestamps -> Manage**.
 
 ## Chapter Detection for Anime
 
@@ -31,17 +32,13 @@ These patterns can be customized in the [Chapter Detection Patterns](https://git
 
 ## How to Identify Anime
 
-The plugin recognizes anime through:
-
-- Jellyfin's genre tags (must include "Anime")
-- Series metadata from TheTVDB plugin
-- Per-series configuration in the Segment Editor
+The plugin recognizes anime when the series has an `anime` tag or an `anime` genre in Jellyfin metadata. TheTVDB plugin can help supply metadata, but it is not required by the plugin.
 
 ## Anime Detection Tips
 
 For better anime support:
 
-1. Ensure your anime series are tagged with the "Anime" genre in Jellyfin
-2. Install the TheTVDB plugin for accurate series identification
-3. Check the "Anime" checkbox in the Segment Editor for manual correction if detection fails
-4. Configure anime-specific regex patterns in "Chapter Detection Options" if needed
+1. Ensure your anime series are tagged with `anime` as a Jellyfin tag or genre.
+2. Configure first-episode handling and post-credits previews under **Detection**.
+3. Use **Timestamps -> Manage** for a per-season preview override.
+4. Configure anime-friendly chapter patterns in [Chapters](https://github.com/intro-skipper/intro-skipper/wiki/Chapter-Detection-Patterns) if needed.

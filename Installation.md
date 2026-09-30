@@ -10,26 +10,22 @@ In Jellyfin, go to <http://localhost:8096/web/#/dashboard/plugins/repositories> 
 
 *If the Jellyfin server is not on your network, replace `localhost` with the server URL*
 
-1. Install the Intro Skipper plugin from the list of a available plugins
-    - In 10.10, the plugin is located in the `Intro-Skipper` section
+1. Install the Intro Skipper plugin from the list of available plugins.
+    - The manifest is version-aware. Jellyfin supplies its version when it requests the manifest, so a compatible plugin release is returned.
 2. Restart Jellyfin
 
 ## Step 2: Verify the plugin
 
-1. Go to Dashboard -> Scheduled Tasks -> Find the Intro Skipper section 
-    - Click the play button for the `Detect and Analyze` task
-2. OPTIONAL: Enable an automatic or button skipping setting
+1. Go to **Dashboard -> Scheduled Tasks** and find **Intro Skipper**.
+    - Click the play button for **Detect and Analyze Media Segments** to begin an initial library pass.
+2. OPTIONAL: Enable automatic skipping or configure the client skip button.
     - See [Jellyfin Skip Options](https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-Skip-Options)
 3. After a season has completed analyzing, play an episode(s)
     1. Status is logged before analyzing each season / movie
-4. If you are sure a button was enabled, but it does not appear:
-    1. Press CTRL (Win) / CMD (Mac) and F5 to reload cache
-    2. Go to Dashboard -> Scheduled Tasks -> Find the Library section 
-        - Click the play button for the `Media Segment Scan` task
-5. Confirm that timestamps were saved during analysis
-    1. Open the Intro Skipper plugin settings
-    2. Scroll to Edit Timestamps & Fingerprints
-    3. Select the show, season, and episodes
+4. Open **Intro Skipper -> Timestamps** and select a library, show, season, or movie to verify the detected segments.
+5. If a client does not show a skip button, reload its cache and confirm that the client supports Jellyfin MediaSegments. Server-side segment data is available even when a particular client does not expose a button.
+
+The **Timestamps** dashboard is also where you can choose a per-season analyzer action, disable automatic segments for an individual item, edit user segments, queue a targeted scan, or erase a selection (optionally including its detection cache).
 
 ## Code Signing Certificate
 

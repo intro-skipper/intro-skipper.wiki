@@ -6,11 +6,11 @@ Intro Skipper supports detecting segments in movies as well as TV episodes.
 
 ### Movie Detection
 
-Movies are automatically detected and analyzed differently from TV episodes:
+Movies are queued as individual items and use the same segment model as episodes:
 
-- **Detection:** Movies under 15 minutes long can have segments detected
-- **Credits Duration:** Extended analysis window up to 15 minutes for movie credits
-- **Analysis Methods:** All standard detection methods (chapter, chromaprint, black frame, silence) apply
+- **Detection:** Chapter, Chromaprint, credits/keyframe, and boundary-refinement analysis can be used for movies.
+- **Credits Duration:** Movie credits use an extended maximum credits window of 900 seconds (15 minutes) by default.
+- **Chromaprint:** A single movie cannot provide a recurring-audio comparison by itself; chapter and visual analysis can still work without duplicate files.
 
 ### Enable Movie Analysis
 
@@ -125,8 +125,8 @@ Intro Skipper detects five different types of segments in media files:
 
 **Detection:**
 
-- Duration: 15 seconds to 2 minutes
-- Primarily available for segment editor (manual tagging)
+- Chapter-labelled commercial breaks are supported, and multiple commercial segments may be stored for one item.
+- Duration: 15 seconds to 2 minutes by default.
 
 **Note:** Most streaming sources (Netflix, Jellyfin) don't have commercials. This type is useful for:
 
@@ -161,7 +161,7 @@ For each segment type, adjust:
 
 ### Per-Episode Customization
 
-In **Segment Editor** (Dashboard → Intro Skipper):
+In **Intro Skipper -> Timestamps**:
 
 - Manually add, remove, or edit segments
 - Change segment types for individual episodes
@@ -175,8 +175,8 @@ Different detection methods work better for different segment types:
 |--------|----------|-------------|
 | **Chapter** | Properly-named chapters | Requires accurate chapter names |
 | **Chromaprint** | Recurring audio (intros, credits) | Requires multiple files with same audio |
-| **Black Frame** | Visually distinct segments | CPU-intensive, can be inaccurate |
-| **Silence** | Silent segments | May detect unexpected silence |
+| **Black frame / keyframe visuals** | Rolling or card-style credits | CPU-intensive; visual content can be ambiguous |
+| **Silence** | Boundary refinement | Does not identify a segment by itself |
 
 ## Tips for Better Detection
 
@@ -192,7 +192,7 @@ Different detection methods work better for different segment types:
 
 3. **For Previews and Recaps**
    - These vary widely in placement and format
-   - Manual editing in Segment Editor often needed
+   - Manual editing in Timestamps may be needed
    - Consider disabling if causing false positives
 
 4. **For Movies**
@@ -205,14 +205,8 @@ Different detection methods work better for different segment types:
    - Stricter duration limits reduce false positives
    - Chromaprint analysis takes the longest
 
-## Segment Editor
+## Editing and suppressing segments
 
-The Segment Editor provides manual control over detected segments:
+Use **Intro Skipper -> Timestamps** to view segments by library, show, season, or movie. The editor can add, move, and delete user segments. Deleting an automatic segment suppresses it so a later analysis does not immediately recreate the same overlapping result; the segment can be restored from the editor when needed.
 
-1. **View/Edit:** See all detected segments for a show/season
-2. **Add/Remove:** Manually add or remove segments
-3. **Change Type:** Convert intro to recap, etc.
-4. **Bulk Operations:** Apply changes to entire seasons
-5. **Override:** Exclude items from future automatic analysis
-
-See [Tips and Tricks](https://github.com/intro-skipper/intro-skipper/wiki/Tips-and-Tricks) for detailed instructions.
+The item-level visibility toggle withholds automatic segments from Jellyfin without deleting the stored analysis. User-provided segments continue to sync, and re-enabling the item restores the automatic mirror without requiring a new scan.

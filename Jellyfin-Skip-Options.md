@@ -1,4 +1,4 @@
-**The *official* skip options are per-client and only available in 10.10+**
+**Jellyfin's native skip options are configured per client.**
 
 - Open client Settings
 
@@ -8,6 +8,6 @@
 
 - Scroll to the bottom of Advanced
 
-*Note: When using the **server-side** auto skip, set these options to "None" to avoid conflicts.*
+Intro Skipper can also request server-side automatic skipping for intros and credits from its General settings. A user's explicit Jellyfin playback preference takes precedence. If you prefer the client button, leave automatic skipping disabled.
 
 ![Screenshot_20241026_231321_Jellyfin](https://github.com/user-attachments/assets/fa287c0d-5a9e-4121-9a95-14c014846d6b)

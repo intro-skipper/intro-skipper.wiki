@@ -8,26 +8,24 @@ The plugin settings are organized into the following sections.
 
 *Segment duration limits, analysis percentage, and chromaprint settings*
 
-## [Playback](https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Playback)
+## [Detection](https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Playback)
 
-*Fine-tune how segment boundaries are determined: silence detection, keyframe snapping, chapter snapping, and playback offsets*
+*Fine-tune how segment boundaries are determined: silence detection, keyframe snapping, chapter snapping, first-episode handling, and playback offsets*
 
-## [Black Frame Detection](https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Black-Frame)
+## [Black Frame](https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Black-Frame)
 
 *Settings for black frame analysis used to detect credits and recap boundaries*
 
-## [Performance](https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Performance)
+## [FFmpeg](https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Performance)
 
-*FFmpeg process configuration, parallelism, caching, and system resource settings*
+*FFmpeg process configuration, parallelism, timeouts, audio selection, and caching*
 
 ## [Timestamps](https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Timestamps)
 
 *View and edit detected segment timestamps per show and season*
 
-## [Anime](https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Anime)
+## [Chapters](https://github.com/intro-skipper/intro-skipper/wiki/Chapter-Detection-Patterns)
 
-*Special settings for anime series: first episode handling and post-credits preview generation*
+*Regular expressions and SponsorBlock labels used to identify segment types from chapter names in media files*
 
-## [Chapter Detection Patterns](https://github.com/intro-skipper/intro-skipper/wiki/Chapter-Detection-Patterns)
-
-*Regular expressions used to identify segment types from chapter names in media files*
+The separate [Anime settings guide](https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Anime) documents the anime-specific controls found under **Detection**.
