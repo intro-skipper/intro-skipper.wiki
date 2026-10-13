@@ -35,7 +35,7 @@ The manifest is selected by Jellyfin version. Refresh the plugin page without ca
 
 ## Status NotSupported
 
-You have installed a plugin version that does not support your Jellyfin major version. Intro Skipper 12.x requires Jellyfin 12.0.0 or newer; use the plugin release matching the server major version.
+You have installed a plugin version that does not support your Jellyfin version. Intro Skipper 12.x requires the newest Jellyfin 12.x; use the plugin release matching the server major version with the newest minor version.
 
 ## Scheduled tasks fail instantly
 
