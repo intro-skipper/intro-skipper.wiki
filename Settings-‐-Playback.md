@@ -1,63 +1,54 @@
 # Detection Settings
 
-These settings control how detected segment boundaries are refined and adjusted after initial analysis.
-
-## Silence Detection
-
-- **Enable Silence Detection** (Default: Disabled)
-  - Adjusts segment endpoints to the nearest period of silence in the audio track.
-  - Useful for achieving clean cuts at natural audio breaks.
-
-- **Noise Tolerance** (Default: -50 dB, visible when silence detection is enabled)
-  - Maximum noise level, in negative decibels, still considered silence.
-  - Lowering this value (e.g. -60) makes detection stricter and requires quieter audio.
-
-- **Minimum Silence Duration (seconds)** (Default: 0.33, visible when silence detection is enabled)
-  - Minimum continuous silence length before it is used as a boundary adjustment point.
+These settings control how segment boundaries are adjusted after analysis.
 
 ## Keyframe and Chapter Snapping
 
 - **Enable Keyframe Snapping** (Default: Enabled)
-  - Adjusts segment endpoints to the nearest video keyframe for smoother seek transitions during skipping.
+  - Moves segment endpoints to nearby video keyframes for smoother seeking.
 
 - **Enable Chapter Snapping** (Default: Enabled)
-  - Adjusts segment start and end times to the nearest chapter boundary when one is within the adjustment window.
+  - Moves segment starts or ends to nearby chapter boundaries.
 
 - **Adjustment Window (Inward) (seconds)** (Default: 5.0)
-  - Maximum seconds to search toward the interior of a segment when looking for an adjustment point (chapter boundary, silence, or keyframe).
-  - Used to tighten (shorten) segment boundaries.
+  - Maximum number of seconds to look inside a detected segment for a better start or end point. A larger value can trim extra time from the beginning or end.
 
 - **Adjustment Window (Outward) (seconds)** (Default: 2.0)
-  - Maximum seconds to search away from a segment boundary when looking for an adjustment point.
-  - Used to expand (widen) segment boundaries.
+  - Maximum number of seconds to look beyond a detected segment for a better start or end point. A larger value can include more time before or after the segment.
 
 - **Snap to Episode Start/End Threshold (seconds)** (Default: 2.0)
-  - If a segment boundary falls within this many seconds of the episode's start or end, it is automatically snapped to match the episode boundary.
-  - Set to 0 to disable.
+  - Snaps a segment boundary to the episode start or end when it is within this distance. Set to 0 to turn this off.
+
+## Intro Offsets
+
+- **Intro Start Offset (seconds)** (Default: 0)
+  - Lets this many seconds of the intro play before skipping begins.
+
+- **Include start offset when snapping to episode start** (Default: Disabled)
+  - Applies the Intro Start Offset even when the intro start is snapped to the beginning of the episode.
+
+- **Intro End Offset (seconds)** (Default: 0)
+  - Resumes playback this many seconds before the detected intro ends.
 
 ## First Episode Handling
 
-- **Ignore Intros for First Episode of a Season** (Default: Disabled)
-  - Prevents the skip button from appearing on the first episode of each season, even when an intro segment is detected.
-  - The first episode is still analyzed; segment data is simply not returned to clients.
-
-- **Only Ignore First Episode of an Anime Season** (Default: Disabled, visible when the above is enabled)
-  - Restricts the first-episode ignore behavior to anime series only.
+- **First episode intro handling (per season)** (Default: Analyze first episode intros)
+  - Choose to analyze first-episode intros, ignore them for every series, or ignore them only for anime.
+  - Ignoring an intro prevents the segment from being returned to clients; it does not skip analysis.
 
 ## Anime Preview Generation
 
-- **Set After-Credits Scene as Preview for Anime** (Default: Disabled)
-  - When credits are detected but no preview segment exists, creates a Preview segment spanning from the end of credits to the end of the episode.
-  - Intended for anime episodes that include a post-credits stinger or scene.
+- **Set post-credits scene as preview for anime** (Default: Disabled)
+  - When enabled and no preview was detected, creates a segment from the end of the last credits block to the end of the episode.
+  - This option can also be set for a show or season in **Timestamps -> Manage**. The segment must meet the minimum preview duration.
 
-## Segment Offset Adjustment
+## Silence Detection
 
-These settings apply a fixed time offset to all skip operations, regardless of how boundaries were detected.
+- **Enable silence detection** (Default: Enabled)
+  - Adjusts the detected introduction end to a nearby quiet point in the audio.
 
-- **Intro Start Offset (seconds)** (Default: 0)
-  - Number of seconds into the intro that will still play before skipping begins.
-  - Example: a value of 3 plays the first 3 seconds of the intro before skipping.
+- **Noise tolerance** (Default: -50 dB, shown when silence detection is enabled)
+  - Maximum audio level still counted as silence. A lower value requires quieter audio.
 
-- **Intro End Offset (seconds)** (Default: 0)
-  - Number of seconds before the segment's end point at which playback resumes.
-  - Example: a value of 3 resumes playback 3 seconds before the detected intro end.
+- **Minimum silence duration (seconds)** (Default: 0.33, shown when silence detection is enabled)
+  - Minimum length of a quiet period before it can be used to adjust an intro end.

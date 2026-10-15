@@ -1,33 +1,24 @@
 # Analysis Settings
 
-> **Note:** Settings changes take effect when the affected items are scanned again. Use **Scan Season**, **Scan Series**, **Scan Movie**, or the scheduled analysis task. Existing stored segments remain until that scan changes them.
+Settings changes take effect when affected media is scanned again. Use **Scan Season**, **Scan Series**, **Scan Movie**, or the scheduled analysis task. Existing stored segments remain until a scan changes them.
 
 ## Analysis Parameters
 
 - **Prefer Chromaprint Analysis** (Default: Disabled)
-  - Runs Chromaprint before chapter analysis for introductions and recaps. Credits use their own chapter/black-frame/card combination policy.
+  - Runs Chromaprint before chapter analysis for introductions and recaps. Credits use a separate combination of chapter, black-frame, visual, and audio evidence.
   - Useful when chapter names are missing or unreliable, but slower than chapter-only detection.
-  - A per-season analyzer action in **Timestamps -> Manage** overrides the normal order for that season.
-
-- **Enhance chapter credits** (Default: Disabled)
-  - Combines a recognized credits chapter with black-frame, card-visual, and Chromaprint candidates. This can extend the authored range or find additional credits blocks.
-  - When disabled, a valid credits chapter is authoritative and is not expanded by the other credits analyzers.
-  - Changing this option reopens credits analysis on the next scan; it does not erase existing segments immediately.
-
-- **Ignore Duration Limits for Chapters** (Default: Disabled)
-  - Allows segments detected from chapters to extend beyond the configured minimum/maximum duration limits.
-  - Useful when chapters are unusually long but correctly named.
+  - A per-season analyzer action in **Timestamps -> Manage** can override the normal order.
 
 - **Percent of Media to Analyze** (Default: 25%, Range: 1–50%)
-  - Limits analysis to this percentage of each item's runtime. For example, 25% restricts analysis to the first quarter of each item.
+  - Limits analysis to this percentage of each item's runtime. For example, 25% restricts analysis to the first quarter of an item.
 
 - **Maximum Runtime to Analyze (minutes)** (Default: 10)
-  - Caps analysis at this number of minutes per item. The actual limit applied is the minimum of `(duration × percent)` and this value.
-  - Increasing this setting will cause analysis to take longer.
+  - Caps the amount analyzed per item. The applied limit is the smaller of `(duration × percent)` and this value.
+  - Increasing this setting can make analysis take longer.
 
 ## Segment Duration Limits
 
-For each segment type, minimum and maximum durations define what qualifies as a valid detection. Audio or chapters that fall outside these ranges are not reported as segments.
+For each segment type, minimum and maximum durations define what qualifies as a valid detection. Audio or chapters outside these ranges are not reported as segments.
 
 | Segment Type | Setting | Default |
 |---|---|---|
@@ -45,14 +36,15 @@ For each segment type, minimum and maximum durations define what qualifies as a 
 | Commercial | Minimum duration (seconds) | 15 |
 | Commercial | Maximum duration (seconds) | 120 |
 
-> **Recap (chapter-based)** limits apply when a chapter name matches the recap regex pattern.  
-> **Recap (detected)** limits apply when black frame or chromaprint detection is used as a fallback.  
-> **Preview** and **Commercial** duration limits are only used when chapter detection is active (i.e. Ignore Duration Limits for Chapters is disabled).
+> **Recap (chapter-based)** limits apply when a chapter name matches the recap pattern. **Recap (detected)** limits apply to black-frame or Chromaprint detection. Preview and Commercial duration limits are used when chapter detection is active and **Ignore duration limits for chapters** is disabled.
 
-## Audio stream selection
+## Chapter Options
 
-- **Probe audio duration for credits** reads the selected audio stream's duration when the container runtime is inflated by other streams.
-- **Preferred stream audio language** selects a matching language tag when available.
-- **Prefer highest audio channel count** chooses the stream with the most channels, using the lowest stream index as the tie breaker.
+- **Ignore duration limits for chapters** (Default: Disabled)
+  - Lets a chapter-detected segment extend to the chapter end when the chapter marker goes beyond other configured limits, such as duration or analysis length.
 
-These options affect newly generated Chromaprint data and are most useful when files contain multiple audio streams.
+- **Enhance chapter credits** (Default: Disabled)
+  - When enabled, combines recognized credits chapters with black-frame and Chromaprint results. This can extend the credits or find additional blocks.
+  - Credits are not re-analyzed until the next scan. When disabled, a recognized credits chapter is used as authored.
+
+For audio and subtitle track settings, see [Tracks Settings](https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Tracks).

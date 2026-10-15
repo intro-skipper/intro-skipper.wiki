@@ -22,11 +22,13 @@
 
 * ### [Black Frame][settings-blackframe]
 
+* ### [Chapters][chapter-patterns]
+
+* ### [Tracks][settings-tracks]
+
 * ### [FFmpeg][settings-ffmpeg]
 
 * ### [Timestamps][settings-timestamps]
-
-* ### [Chapters][chapter-patterns]
 
 * ### [Anime settings guide][settings-anime]
 
@@ -51,28 +53,23 @@
 * ### [Tizen or other client-specific issues][client-issues]
 
 [home]: https://github.com/intro-skipper/intro-skipper/wiki/Home
-
 [movies-segments]: https://github.com/intro-skipper/intro-skipper/wiki/Movies-and-Segment-Types
-
 [installation]: https://github.com/intro-skipper/intro-skipper/wiki/Installation
 [install]: https://github.com/intro-skipper/intro-skipper/wiki/Installation#step-1-install-the-plugin
 [verify]: https://github.com/intro-skipper/intro-skipper/wiki/Installation#step-2-verify-the-plugin
 [custom-ffmpeg]: https://github.com/intro-skipper/intro-skipper/wiki/Custom-FFMPEG-(MacOS)
-
 [official]: https://github.com/intro-skipper/intro-skipper/wiki/Jellyfin-Skip-Options
-
 [settings]: https://github.com/intro-skipper/intro-skipper/wiki/Settings
 [settings-general]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-General
 [settings-analysis]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Analysis
 [settings-detection]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Playback
 [settings-blackframe]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Black-Frame
+[chapter-patterns]: https://github.com/intro-skipper/intro-skipper/wiki/Chapter-Detection-Patterns
+[settings-tracks]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Tracks
 [settings-ffmpeg]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Performance
 [settings-timestamps]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Timestamps
 [settings-anime]: https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Anime
-[chapter-patterns]: https://github.com/intro-skipper/intro-skipper/wiki/Chapter-Detection-Patterns
-
 [scheduled-tasks]: https://github.com/intro-skipper/intro-skipper/wiki/Scheduled-Tasks
-
 [troubleshooting]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting
 [no-segments]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#no-segments-detected-or-segments-are-not-being-skipped
 [sqlite-error]: https://github.com/intro-skipper/intro-skipper/wiki/Troubleshooting#sqlite-or-database-errors

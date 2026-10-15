@@ -1,38 +1,30 @@
 # FFmpeg Settings
 
-These settings control how the plugin utilizes system resources during analysis and caching.
+These settings control how the plugin uses system resources during analysis and caching.
 
 ## FFmpeg Process Settings
 
-- **Maximum Degree of Parallelism** (Default: 2)
-  - Maximum number of episodes that can be analyzed simultaneously.
-  - Higher values speed up analysis but use more CPU and memory.
-  - Recommended: 2–4 for most systems.
+- **Maximum degree of parallelism** (Default: 2)
+  - Maximum number of seasons analyzed concurrently. Episodes within each season are analyzed sequentially.
+  - Higher values can speed up library-wide analysis but use more CPU and memory.
 
-- **FFmpeg Process Priority** (Default: Below Normal)
-  - Sets the CPU scheduling priority of FFmpeg analysis processes relative to other work.
-  - Options: Idle, Below Normal, Normal, Above Normal, High, Highest
-  - Lower priority reduces the impact on server responsiveness during analysis.
+- **FFmpeg Priority** (Default: Below Normal)
+  - Sets the CPU scheduling priority of FFmpeg analysis processes.
+  - Options: Idle, Below Normal, Normal, Above Normal, High, Highest. Lower priority reduces the impact on server responsiveness during analysis.
 
-- **FFmpeg Process Threads** (Default: 0 / Auto)
-  - Number of CPU threads each FFmpeg process may use.
-  - 0 (default) lets FFmpeg determine the optimal thread count automatically.
-  - Set a specific value to cap CPU usage on lower-powered systems.
+- **FFmpeg codec threads** (Default: 0 / automatic)
+  - Number of codec threads per FFmpeg process. 0 lets FFmpeg choose. Lower values reduce CPU use but may slow scans.
 
-- **FFmpeg Scan Timeout (seconds)** (Default: 300)
-  - Stops a fingerprint or detection scan that exceeds this limit.
-  - Increase it for high-bitrate media or slow storage. Set it to 0 to disable the limit.
+- **FFmpeg scan timeout (seconds)** (Default: 300)
+  - Stops a fingerprint or detection scan that exceeds this limit. Increase it for high-bitrate media or slow storage. Set it to 0 to disable the limit.
 
-## Audio and Caching
-
-- **Probe Audio Duration for Credits** (Default: Disabled)
-  - Uses ffprobe to read the actual audio stream duration before credits fingerprinting.
-  - Helps when the container's reported runtime is inflated by subtitle or secondary video tracks, which can cause credits to be missed.
+## Detection Cache
 
 - **Cache Compression Level** (Default: Optimal)
-  - Brotli compression level applied to stored audio fingerprint data.
-  - Options: No Compression, Fastest, Optimal, Smallest Size
-  - Higher compression reduces disk usage at the cost of more CPU time during writes.
-  - Changing this setting only affects newly written cache entries.
+  - Brotli compression level applied to detection-cache data.
+  - Options: No Compression, Fastest, Optimal, Smallest Size.
+  - Higher compression reduces disk usage at the cost of more CPU time during writes. Changing this affects only newly written cache entries.
 
-The support log is available under **Information** in the plugin dashboard and includes the detected FFmpeg path, version checks, scan state, warnings, and storage usage.
+Audio and subtitle track settings are documented on the [Tracks Settings](https://github.com/intro-skipper/intro-skipper/wiki/Settings-%E2%80%90-Tracks) page.
+
+The support log under **Information** includes the detected FFmpeg path, version checks, scan state, warnings, and storage usage.

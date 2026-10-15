@@ -1,6 +1,12 @@
-﻿# Chapter Detection Settings
+# Chapter Detection Settings
 
 Chapter detection uses regular expressions to identify segment types from chapter names in media files. This is useful for files that have properly named chapters.
+
+## Chapter Source and Options
+
+The **Chapters** page includes **Use embedded chapters for analysis** (Default: Disabled). When disabled, the plugin uses the chapters Jellyfin provides. When enabled, it reads chapter markers from the media file itself. This can ignore chapters added to Jellyfin by other plugins and may take longer because the file must be probed. Changing this setting queues affected media for analysis again.
+
+**Ignore duration limits for chapters** lets chapter-detected segments extend to the chapter end when other duration limits would cut them short. **Enhance chapter credits** combines recognized credits chapters with black-frame and Chromaprint results, which can extend credits or find additional blocks. Credits reflect this setting after the next scan.
 
 ## Introduction Chapter Pattern
 
@@ -10,109 +16,57 @@ Matches chapter names containing:
 
 - "Intro" or "Introduction"
 - "OP" (Opening - common in anime)
-- Cases like "Intro", "Opening", "Intro Scene"
 
-Examples that match:
-
-- "Intro"
-- "Opening Theme"
-- "OP1"
-- "Opening OP01"
+Examples that match: "Intro", "Opening Theme", "OP1", "Opening OP01".
 
 ## Credits/Ending Chapter Pattern
 
 **Default Pattern:** `(^|\s)(Credits?|ED|Ending|Outro)(?![\s:]+End)(\s|:|$)`
 
-Matches chapter names containing:
-
-- "Credits" or "Credit"
-- "ED" (Ending - common in anime)
-- "Ending" or "Outro"
-
-Examples that match:
-
-- "Credits"
-- "ED1"
-- "Ending Theme"
-- "Outro"
+Matches "Credits" or "Credit", "ED", "Ending", or "Outro".
 
 ## Preview Chapter Pattern
 
 **Default Pattern:** `(^|\s)(Preview|PV|Sneak\s?Peek|Coming\s?(Up|Soon)|Next\s+(time|on|episode)|Extra|Teaser|Trailer)(?![\s:]+End)(\s|:|$)`
 
-Matches chapter names containing:
-
-- "Preview" or "PV" (common in anime)
-- "Sneak Peek"
-- "Coming Up" or "Coming Soon"
-- "Next on" or "Next time"
-- "Extra", "Teaser", "Trailer"
+Matches names such as "Preview", "PV", "Sneak Peek", "Coming Up", "Next time", "Extra", "Teaser", or "Trailer".
 
 ## Recap Chapter Pattern
 
 **Default Pattern:** `(^|\s)(Re?cap|Sum{1,2}ary|Prev(ious(ly)?)?|(Last|Earlier)(\s\w+)?|Catch[ -]up)(?![\s:]+End)(\s|:|$)`
 
-Matches chapter names containing:
-
-- "Recap" or "Cap"
-- "Summary"
-- "Previously" or "Previously on"
-- "Last [episode]"
-- "Earlier [time]"
-- "Catch-up" or "Catch up"
+Matches "Recap", "Cap", "Summary", "Previously", "Last [episode]", "Earlier [time]", or "Catch-up".
 
 ## Commercial Chapter Pattern
 
 **Default Pattern:** `(^|\s)(Ad(vert(isement)?)?|Commercial|Intermission)(?![\s:]+End)(\s|:|$)`
 
-Matches chapter names containing:
-
-- "Ad", "Advertisement", "Advert"
-- "Commercial"
-- "Intermission"
+Matches "Ad", "Advertisement", "Commercial", or "Intermission".
 
 ## Customizing Patterns
 
-To modify these patterns:
-
-1. Open the Intro Skipper plugin settings
-2. Navigate to the **Chapters** tab
-3. Edit the regex patterns as needed
-4. Use the **Reset to default** button to restore a pattern to its original value
-5. Save your settings. A chapter match is used during the next analysis of the affected item.
+1. Open the Intro Skipper plugin settings and select the **Chapters** page.
+2. Edit the pattern for the chapter type.
+3. Use **Reset to default** to restore the original pattern.
+4. Save settings. A chapter match is used during the next analysis of affected media.
 
 ### Pattern Syntax
-
-These use standard regular expression (regex) syntax:
 
 - `^` = start of string
 - `$` = end of string
 - `\s` = whitespace
 - `|` = OR operator
 - `()` = grouping
-- `?!` = negative lookahead
+- `(?![\s:]+End)` = excludes chapter names ending with " End" or ": End" (for example, "Intro End Screen")
 
-### Pattern Modifiers
-
-The patterns include:
-
-- `(?![\s:]+End)` = Negative lookahead to exclude chapters ending with " End" or ": End" (prevents matching "Intro End Screen")
-- Case-insensitive matching
-
-The plugin can also recognize known SponsorBlock chapter labels when **Enable SponsorBlock chapter detection** is enabled.
+Matching is case-insensitive. The plugin can also recognize known SponsorBlock chapter labels when **Enable SponsorBlock chapter detection** is enabled.
 
 ### Testing Changes
 
-After modifying patterns:
-
-1. Run **Erase** for the affected season or item from **Timestamps -> Manage** if you need to discard old results and cached data.
-2. Re-run analysis on a test episode or season.
-3. Verify results in **Timestamps**.
+Save the new patterns and scan a test episode or season. A targeted scan reuses valid cached fingerprints. Use the **Erase** options on **Timestamps -> Manage** only when you also intend to remove stored results or cached data; user-created segments are kept, and deletion locks can be removed separately.
 
 ## Tips for Better Detection
 
-- Keep patterns simple and specific to your media library
-- Test patterns with sample episodes first
-- Consider your chapter naming conventions
-- Use the **Timestamps** tab to manually verify detections
-- Document any custom patterns you create for future reference
+- Keep patterns simple and specific to your library.
+- Test patterns with sample episodes first.
+- Use the **Timestamps** page to verify detections.

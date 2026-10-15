@@ -1,13 +1,13 @@
-First, make sure to select the desired show under Select TV series / movie to manage
+First, select the desired show under **Select TV series / movie to manage**.
 
-You will then need to select a season under Select season to manage. Due to the way Jellyfin handles media, each season is treated as a separate item and has to be set individually.
+Then select a season under **Select season to manage**. Jellyfin treats each season as a separate item, so configure them individually.
 
-You can select the analysis types that will be used in the Analyzer actions section. If the season does not have chapters or they are inaccurate, try setting Chromaprint here. If you would like to manually set the timestamps, it is best to select None here. After making changes, make sure to use the Scan season button just above the Fingerprint Visualizer to apply them.
+Choose the analysis types in **Analyzer actions**. If a season has no useful chapters, try Chromaprint. Choose **None** if you want to manage timestamps manually. After changing an analyzer action, use **Scan Season** to apply it.
 
-Shows must be edited as pairs, which are selected under Select a first and second episode. Once both episodes are selected, more options will appear along with any current settings for them.
+Shows must be edited in pairs, selected under **Select a first and second episode**. After selecting both episodes, the current settings and additional controls appear.
 
-Each pair of shows will display the current timestamps in the Introduction timestamp editor. Clicking a value will display the current timestamp in seconds and can be edited, as needed. Once you are done editing, make sure to Update timestamps just above the Fingerprint Visualizer.
+Each pair shows the current timestamps in the Introduction timestamp editor. Select a value to view and edit its time in seconds, then choose **Update timestamps** to save.
 
-A visual representation of how chromaprint determined the matching segments is provided by the Fingerprint Visualizer. Hovering over a section will show how closely it matched between the two selected episodes.
+The Fingerprint Visualizer shows how Chromaprint matched segments between the selected episodes. Hover over a section to see the match strength.
 
-You can remove any edits by using the Erase timestamps button, but the values determined by the plugin will be restored on the next scan. If you want to completely start over, select the option to Include cached fingerprint files before using the Erase timestamps button. This will remove the values saved during analysis and allow the episode or season to be scanned as though it were just added.
+Use **Erase timestamps** to remove automatic results and analysis state. User-created segments are kept. The erase dialog can include cached fingerprints; its **Let deleted segments be detected again** option removes deletion locks so a later scan can recreate automatic segments that were previously deleted. Without that option, deleted automatic ranges remain suppressed.

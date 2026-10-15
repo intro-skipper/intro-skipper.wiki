@@ -1,50 +1,52 @@
 # General Settings
 
+## Segment Types to Scan
+
+Choose which types of segments to detect during analysis:
+
+- **Introduction** — Theme songs and opening sequences
+- **Credits** — Ending credits
+- **Recap** — “Previously on...” segments
+- **Preview** — “Next time...” or preview segments
+- **Commercials** — Commercial breaks
+
 ## Automatic Analysis
 
 - **Automatically Analyze New Media** (Default: Enabled)
-  - When enabled, newly added media is automatically queued for segment analysis.
-  - To configure the scheduled task timing, see [Scheduled Tasks](https://github.com/intro-skipper/intro-skipper/wiki/Scheduled-Tasks).
+  - Automatically queues newly added media for segment analysis.
+  - To configure when the scheduled task runs, see [Scheduled Tasks](https://github.com/intro-skipper/intro-skipper/wiki/Scheduled-Tasks).
 
 - **Re-analyze Settled Seasons** (Default: Disabled)
-  - When a season has received no new episodes for the configured delay, the entire season is re-analyzed.
-  - Audio fingerprint detection compares episodes against each other, so segments first derived from a partial season improve once the full season is present.
-  - Uses cached fingerprints; does not re-decode media.
+  - When a season has no new episodes for the configured delay, re-analyzes the season using cached fingerprints so its segments can be recomputed against the full season.
+  - Media is not re-decoded.
 
-- **Settled Season Delay (hours)** (Default: 24, visible when Re-analyze Settled Seasons is enabled)
-  - Number of hours with no new episode additions before a season is treated as settled and eligible for re-analysis.
+- **Settled Season Delay (hours)** (Default: 24, shown when Re-analyze Settled Seasons is enabled)
+  - Number of hours without new episodes before a season is treated as settled and eligible for re-analysis.
 
 - **Update Missing Segments During Scan** (Default: Enabled)
-  - During a library scan, updates media segments for any uncached or recently changed media.
-  - **Warning:** Disable this if you are using media segment providers other than Intro Skipper.
+  - During a library scan, updates media segments for any uncached media, including recently added, modified, or previously skipped (but not ignored) files.
+  - **Warning:** Disable this if you use media segment providers other than Intro Skipper.
+
+- **Analyze Season 0 (Specials / Extras)** (Default: Disabled)
+  - Includes specials and extras (Season 0) in analysis.
+  - If a show has both a specials and an extras folder, Jellyfin identifies extras as Season 0 regardless of this setting.
 
 ## Exclusions
 
 - **Excluded Series**
-  - Series names to exclude from analysis, matched exactly and case-insensitively.
-  - Start typing to pick from series already in your libraries.
+  - Series names to exclude from analysis, matched exactly and case-insensitively. Start typing to choose a series from your libraries.
 
 - **Excluded Movies**
   - Movie names to exclude from analysis, matched exactly and case-insensitively.
 
 - **Excluded Paths**
-  - Filesystem paths to exclude from analysis. Media under these paths will be skipped entirely.
+  - Filesystem paths to exclude from analysis. Media under these paths is skipped.
 
-## Segment Types to Scan
-
-Select which types of segments the plugin will detect during analysis:
-
-- **Introduction** — Theme songs and opening sequences
-- **Credits** — Ending credits
-- **Recap** — "Previously on..." segments
-- **Preview** — "Next time..." or preview segments
-- **Commercials** — Commercial breaks
+- **Clear Excluded Timestamps**
+  - Removes stored automatic timestamp and detection-cache rows for media currently matched by the exclusion lists. User-created segments and included media in the same seasons are kept.
+  - The confirmation option **Let deleted segments be detected again** removes deletion locks so a later scan can recreate automatic segments that were previously deleted.
 
 ## Other Settings
-
-- **Analyze Season 0 (Specials / Extras)** (Default: Disabled)
-  - Includes specials and extras (Season 0) in analysis.
-  - Note: shows that have both a specials and extras folder identify extras as Season 0, regardless of this setting.
 
 - **Auto-skip intros / Auto-skip credits-outros** (Default: Disabled)
   - Requests server-side automatic skipping for users who have not explicitly chosen a Jellyfin preference. An explicit user preference takes precedence.
@@ -53,17 +55,14 @@ Select which types of segments the plugin will detect during analysis:
   - Hides the skip button this many seconds before the segment ends. The regular skip-button hide delay still applies.
 
 - **Use File Transformation Plugin** (Default: Disabled)
-  - Enables integration with the [File Transformation Plugin](https://github.com/IAmParadox27/jellyfin-plugin-file-transformation) to patch skip button styles into the Jellyfin web interface.
-  - Requires the File Transformation Plugin to be installed separately.
+  - Enables integration with the [File Transformation Plugin](https://github.com/IAmParadox27/jellyfin-plugin-file-transformation) to add skip-button styles to the Jellyfin web interface. The plugin must be installed separately.
 
-- **Skip Button Hide Delay (seconds)** (Default: 8, visible when File Transformation Plugin is enabled)
-  - How long the skip button remains visible before automatically hiding. Set to 0 to keep it always visible.
-  - Only applies to the web client.
+- **Skip Button Hide Delay (seconds)** (Default: 8, shown when File Transformation Plugin is enabled)
+  - How long the skip button remains visible before automatically hiding. Set to 0 to keep it always visible. Only applies to the web client.
 
 - **Show Intro Skipper in Main Menu** (Default: Enabled)
-  - Adds a link to the Intro Skipper dashboard in the Jellyfin main navigation menu.
-  - Save and refresh the client to apply changes.
+  - Adds a link to the Intro Skipper dashboard in Jellyfin's main navigation. Save and refresh the client to apply.
 
 ## Per-item visibility
 
-An item can be disabled from **Timestamps** without deleting its analysis. Automatic segments for that item are withheld from Jellyfin, while user-provided segments remain available. Re-enable the item to restore its automatic segments without re-analysis.
+An item can be disabled from **Timestamps** without deleting its analysis. Automatic segments for that item are withheld from Jellyfin, while user-created segments remain available. Re-enable the item to restore its automatic segments without re-analysis.
